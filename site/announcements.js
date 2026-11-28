@@ -18,6 +18,23 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261128_02',
+    date: '2026-11-28',
+    title: '新增无签到站 ccccccc；星期五 / 大肘子暂停注册；星期五换域名；萨摩耶改站内签到',
+    content: '<strong>✅ 新增无签到站：ccccccc</strong><br>' +
+      '注册送 1r，无签到。群内福利好，群主经常在群里抽奖 / 聊天。<br>' +
+      '聊天群 <code>1127936142</code>，通知群 <code>613833653</code>。<br>' +
+      '<a href="https://cf.dzhsmartai.com/register?aff=Y58BK4G7AT6C" target="_blank" rel="noopener">https://cf.dzhsmartai.com/register?aff=Y58BK4G7AT6C</a><br><br>' +
+      '<strong>🔒 星期五暂停注册，且换域名</strong><br>' +
+      '目前关闭注册，站点网址换成 <a href="https://cn.fri5.top" target="_blank" rel="noopener">https://cn.fri5.top</a>，注册链接也跟着换成：<br>' +
+      '<a href="https://cn.fri5.top/sign-up?aff=ho2r" target="_blank" rel="noopener">https://cn.fri5.top/sign-up?aff=ho2r</a><br><br>' +
+      '<strong>🔒 大肘子暂停注册</strong><br>' +
+      '目前关闭注册，等重新开放再去看。<br><br>' +
+      '<strong>📝 萨摩耶改为站内签到</strong><br>' +
+      '签到不用再去群里了，改成站内签到，需要先在站内绑定 QQ 邮箱。',
+    type: 'update',
+  },
+  {
     id: '20261128_01',
     date: '2026-11-28',
     title: '新增签到站：fox / 龙族',
