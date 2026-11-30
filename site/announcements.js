@@ -18,6 +18,15 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261130_03',
+    date: '2026-11-30',
+    title: '新增签到站：RunToken（焕新版）',
+    content: '<strong>✅ 新增签到站：RunToken（焕新版）</strong><br>' +
+      '注册送 0.5；签到 2～20，<strong>额度 1 比 1</strong>。<br>' +
+      '<a href="https://www.runtoken.ai/sign-up?aff=1GZZ" target="_blank" rel="noopener">https://www.runtoken.ai/sign-up?aff=1GZZ</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261130_02',
     date: '2026-11-30',
     title: '新增有条件签到站：奇异果；cccccc 改为签到站；ruachat 爆雷提醒',
