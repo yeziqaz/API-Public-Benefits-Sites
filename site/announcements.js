@@ -18,6 +18,21 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261130_01',
+    date: '2026-11-30',
+    title: '新增签到站：星云智联；双子星暂停注册；芋头饭限时开放注册',
+    content: '<strong>✅ 新增签到站：星云智联</strong><br>' +
+      '群内绑定每日机器人签到，有公益模型，每周还有群内抽奖。<br>' +
+      '<a href="https://xinyunapi.cn/sign-up?aff=jRhH" target="_blank" rel="noopener">https://xinyunapi.cn/sign-up?aff=jRhH</a><br><br>' +
+      '<strong>🔒 双子星暂停注册</strong><br>' +
+      '双子星目前停止注册，等重新开放再去看。<br><br>' +
+      '<strong>⏰ 芋头饭限时开放注册</strong><br>' +
+      '开放时间：<strong>11 月 30 日下午 17:00 ～ 12 月 2 日 23:59</strong>。<br>' +
+      '注册送 150 站内额度（1 比 100），想注册的抓紧这段时间。<br>' +
+      '<a href="https://api2.yutou.fun/sign-up?aff=1cSH" target="_blank" rel="noopener">https://api2.yutou.fun/sign-up?aff=1cSH</a>',
+    type: 'update',
+  },
+  {
     id: '20261128_02',
     date: '2026-11-28',
     title: '新增无签到站 ccccccc；星期五 / 大肘子暂停注册；星期五换域名；萨摩耶改站内签到',
