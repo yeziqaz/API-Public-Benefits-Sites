@@ -195,10 +195,24 @@ button:focus-visible, select:focus-visible { outline: 2px solid var(--primary); 
 /* 公告和通知中心 */
 .announcement-open { overflow: hidden; }
 .announcement-panel { background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 20px 80px #0003; }
-.panel-header { display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 16px 20px; }
+.panel-header {
+  display: flex; gap: 12px; align-items: center; justify-content: space-between;
+  padding: 12px 12px 12px 20px;
+  position: sticky; top: 0; z-index: 3;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
 .panel-header h3 { margin: 0; }
-.panel-body { padding: 0 20px 20px; }
-.panel-close { border: 0; background: transparent; color: var(--text); cursor: pointer; font-size: 28px; width: 44px; height: 44px; }
+.panel-body { padding: 16px 20px 20px; }
+.panel-close {
+  border: 0; cursor: pointer; font-size: 26px; line-height: 1;
+  width: 40px; height: 40px; border-radius: 10px;
+  background: var(--bg); color: var(--text);
+  display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.panel-close:hover { background: var(--line); }
 .announcement-entry {
   padding: 1.25rem;
   background: var(--card);
