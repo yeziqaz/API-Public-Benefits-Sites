@@ -238,7 +238,7 @@ const SITES = [
     quota: '注册送福利礼包（超多次数卡）\n签到送 30 积分 + 10 rua 币（积分买次卡，rua 币直接消费）',
     register: '填写邀请码 lvP3',
     note: '站子很用心，画风可爱玩法丰富，完全适合 airp 新手',
-    warn: '站子塞的东西太多了，导致进站速度慢了点；额度 30 天会清除',
+    warn: '爆雷：rua 拿爬虫二改 njj 的数据，还把 njj 放到了站子里\n站子塞的东西太多了，导致进站速度慢了点；额度 30 天会清除',
     status: 'ok',
   },
   {
@@ -661,6 +661,25 @@ const SITES = [
     note: '有公益模型，每周群内抽奖',
     status: 'ok',
   },
+  {
+    name: 'cccccc',
+    category: 'checkin',
+    condition: '',
+    link: 'https://cf.dzhsmartai.com/register?aff=Y58BK4G7AT6C',
+    quota: '每日签到 0.1～0.2\n连续签到 7 天奖励 $1，连续 30 天奖励 $5',
+    register: '聊天群 <code>1127936142</code>，通知群 <code>613833653</code>',
+    note: '群内福利好，群主经常抽奖',
+    status: 'ok',
+  },
+  {
+    name: '奇异果',
+    category: 'checkin',
+    condition: '昨日调用次数 ≥ 10 才能签到',
+    link: 'https://www.qiyiguo.uk/sign-up?aff=qm6V',
+    quota: '进群领试吃 4；昨日调用次数 ≥ 10 即可签到',
+    register: '进群 <code>1136603252</code> 领试吃 4',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
@@ -697,17 +716,6 @@ const SITES = [
     warn: '11 月 26 日中午 12:00 停止注册',
     status: 'ok',
     statusText: '11-26 12:00 停止注册',
-  },
-
-  {
-    name: 'cccccc',
-    category: 'nocheckin',
-    condition: '',
-    link: 'https://cf.dzhsmartai.com/register?aff=Y58BK4G7AT6C',
-    quota: '注册送 1r，无签到',
-    register: '聊天群 <code>1127936142</code>，通知群 <code>613833653</code>',
-    note: '群内福利好，群主经常抽奖',
-    status: 'ok',
   },
 
   {
