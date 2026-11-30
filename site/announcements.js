@@ -14,53 +14,35 @@
  * 注意：
  * - 公告不会自动弹出，有未读公告时右上角铃铛显示红点。
  * - 数组顺序 = 页面显示顺序，最新的公告写在最前面（数组第一项）。
+ * - 同一天有多条更新时，不要拆成多条，统一写进当天那一条里（用 <br><br> 分隔）。
  * ========================================================= */
 
 const ANNOUNCEMENTS = [
   {
-    id: '20261130_04',
-    date: '2026-11-30',
-    title: '新增无签到站：moyuu',
-    content: '<strong>✅ 新增无签到站：moyuu</strong><br>' +
-      '注册送 0.36，无签到；是个代码站。<br>' +
-      '<a href="https://moyuu.cc/sign-up?aff=O9hG" target="_blank" rel="noopener">https://moyuu.cc/sign-up?aff=O9hG</a>',
-    type: 'newsite',
-  },
-  {
-    id: '20261130_03',
-    date: '2026-11-30',
-    title: '新增签到站：RunToken（焕新版）',
-    content: '<strong>✅ 新增签到站：RunToken（焕新版）</strong><br>' +
-      '注册送 0.5；签到 2～20，<strong>额度 1 比 1</strong>。<br>' +
-      '<a href="https://www.runtoken.ai/sign-up?aff=1GZZ" target="_blank" rel="noopener">https://www.runtoken.ai/sign-up?aff=1GZZ</a>',
-    type: 'newsite',
-  },
-  {
-    id: '20261130_02',
-    date: '2026-11-30',
-    title: '新增有条件签到站：奇异果；cccccc 改为签到站；ruachat 爆雷提醒',
-    content: '<strong>✅ 新增签到站：奇异果（有条件签到）</strong><br>' +
-      '进群领试吃 4（群号 <code>1136603252</code>）；<strong>昨日调用次数 ≥ 10 即可签到</strong>。<br>' +
-      '<a href="https://www.qiyiguo.uk/sign-up?aff=qm6V" target="_blank" rel="noopener">https://www.qiyiguo.uk/sign-up?aff=qm6V</a><br><br>' +
-      '<strong>📝 cccccc 改为签到站</strong><br>' +
-      '现在有签到了：每日签到 0.1～0.2，连续签到 7 天奖励 $1，连续 30 天奖励 $5。已从无签到站挪到签到站。<br><br>' +
-      '<strong>⚠️ ruachat 爆雷提醒</strong><br>' +
-      'rua 拿爬虫二改 njj 的数据，还把 njj 放到了站子里，介意的慎用。',
-    type: 'update',
-  },
-  {
     id: '20261130_01',
     date: '2026-11-30',
-    title: '新增签到站：星云智联；双子星暂停注册；芋头饭限时开放注册',
+    title: '新增 星云智联 / RunToken / 奇异果 / moyuu；cccccc 改签到站；双子星暂停注册；芋头饭限时开注；ruachat 爆雷提醒',
     content: '<strong>✅ 新增签到站：星云智联</strong><br>' +
       '群内绑定每日机器人签到，有公益模型，每周还有群内抽奖。<br>' +
       '<a href="https://xinyunapi.cn/sign-up?aff=jRhH" target="_blank" rel="noopener">https://xinyunapi.cn/sign-up?aff=jRhH</a><br><br>' +
+      '<strong>✅ 新增签到站：RunToken（焕新版）</strong><br>' +
+      '注册送 0.5；签到 2～20，额度 1 比 1。<br>' +
+      '<a href="https://www.runtoken.ai/sign-up?aff=1GZZ" target="_blank" rel="noopener">https://www.runtoken.ai/sign-up?aff=1GZZ</a><br><br>' +
+      '<strong>✅ 新增签到站：奇异果（有条件签到）</strong><br>' +
+      '进群领试吃 4（群号 <code>1136603252</code>）；昨日调用次数 ≥ 10 即可签到。<br>' +
+      '<a href="https://www.qiyiguo.uk/sign-up?aff=qm6V" target="_blank" rel="noopener">https://www.qiyiguo.uk/sign-up?aff=qm6V</a><br><br>' +
+      '<strong>✅ 新增无签到站：moyuu</strong><br>' +
+      '注册送 0.36，无签到；是个代码站。<br>' +
+      '<a href="https://moyuu.cc/sign-up?aff=O9hG" target="_blank" rel="noopener">https://moyuu.cc/sign-up?aff=O9hG</a><br><br>' +
+      '<strong>📝 cccccc 改为签到站</strong><br>' +
+      '现在有签到了：每日签到 0.1～0.2，连续签到 7 天奖励 $1，连续 30 天奖励 $5。已从无签到站挪到签到站。<br><br>' +
       '<strong>🔒 双子星暂停注册</strong><br>' +
       '双子星目前停止注册，等重新开放再去看。<br><br>' +
       '<strong>⏰ 芋头饭限时开放注册</strong><br>' +
-      '开放时间：<strong>11 月 30 日下午 17:00 ～ 12 月 2 日 23:59</strong>。<br>' +
-      '注册送 150 站内额度（1 比 100），想注册的抓紧这段时间。<br>' +
-      '<a href="https://api2.yutou.fun/sign-up?aff=1cSH" target="_blank" rel="noopener">https://api2.yutou.fun/sign-up?aff=1cSH</a>',
+      '开放时间：<strong>11 月 30 日下午 17:00 ～ 12 月 2 日 23:59</strong>。注册送 150 站内额度（1 比 100），想注册的抓紧。<br>' +
+      '<a href="https://api2.yutou.fun/sign-up?aff=1cSH" target="_blank" rel="noopener">https://api2.yutou.fun/sign-up?aff=1cSH</a><br><br>' +
+      '<strong>⚠️ ruachat 爆雷提醒</strong><br>' +
+      'rua 拿爬虫二改 njj 的数据，还把 njj 放到了站子里，介意的慎用。',
     type: 'update',
   },
   {
@@ -93,24 +75,18 @@ const ANNOUNCEMENTS = [
     type: 'newsite',
   },
   {
-    id: '20261127_02',
-    date: '2026-11-27',
-    title: '新增签到站：咕咕嘎',
-    content: '<strong>✅ 新增签到站：咕咕嘎</strong><br>' +
-      '注册送零额度，有签到：签到 $0.004 - $0.05，<strong>签到额度有效期 7 天</strong>，记得及时用。<br>' +
-      '免费模型：glm-5.3-flash、deepseek-v4.1-flash，<strong>每天可用 100 次</strong>（仅限网页兑换内，共 400 次，128K 上下文）。参考价格：鹅 gemini-3.8-flash-ais 0.015/次。<br>' +
-      '<a href="https://v2.aicode2api.cc/register?aff=SUFL2ZB2TCM5" target="_blank" rel="noopener">https://v2.aicode2api.cc/register?aff=SUFL2ZB2TCM5</a>',
-    type: 'newsite',
-  },
-  {
     id: '20261127_01',
     date: '2026-11-27',
-    title: '幸运熊需要重新注册（网站崩了，额度群内补）',
+    title: '幸运熊需要重新注册；新增签到站咕咕嘎',
     content: '<strong>📝 幸运熊需要重新注册</strong><br>' +
-      '幸运熊网站崩了，之前的账号数据没了，<strong>需要重新注册</strong>。之前充过 / 有额度的，可以进群找管理员补，群号 <code>1045541629</code>。<br>' +
+      '幸运熊网站崩了，之前的账号数据没了，需要重新注册。之前充过 / 有额度的，可以进群找管理员补，群号 <code>1045541629</code>。<br>' +
       '现在走邀请链接注册送试吃 2，有签到。<br>' +
-      '<a href="https://lucky-bear.asia/sign-up?aff=kz58" target="_blank" rel="noopener">https://lucky-bear.asia/sign-up?aff=kz58</a>',
-    type: 'update',
+      '<a href="https://lucky-bear.asia/sign-up?aff=kz58" target="_blank" rel="noopener">https://lucky-bear.asia/sign-up?aff=kz58</a><br><br>' +
+      '<strong>✅ 新增签到站：咕咕嘎</strong><br>' +
+      '注册送零额度，有签到：签到 $0.004 - $0.05，签到额度有效期 7 天，记得及时用。<br>' +
+      '免费模型：glm-5.3-flash、deepseek-v4.1-flash，每天可用 100 次（仅限网页兑换内，共 400 次，128K 上下文）。参考价格：鹅 gemini-3.8-flash-ais 0.015/次。<br>' +
+      '<a href="https://v2.aicode2api.cc/register?aff=SUFL2ZB2TCM5" target="_blank" rel="noopener">https://v2.aicode2api.cc/register?aff=SUFL2ZB2TCM5</a>',
+    type: 'newsite',
   },
   {
     id: '20261126_01',
@@ -122,78 +98,54 @@ const ANNOUNCEMENTS = [
     type: 'update',
   },
   {
-    id: '20261125_03',
+    id: '20261125_01',
     date: '2026-11-25',
-    title: '移除 zooAPI；AnAn 明天中午 12:00 停止注册；nodex 暂停注册',
+    title: '移除 zooAPI；AnAn 明天中午 12:00 停止注册；nodex 暂停注册；新增签到站卡扣',
     content: '<strong>📝 移除站子：zooAPI</strong><br>' +
       'zooAPI 已从合集中删除，不再收录。<br><br>' +
       '<strong>⏰ AnAn 明天中午 12:00 停止注册</strong><br>' +
-      '11 月 26 日中午 12:00 停止注册，<strong>很好吃</strong>，没注册的可以先注册着！<br>' +
+      '11 月 26 日中午 12:00 停止注册，很好吃，没注册的可以先注册着！<br>' +
       '<a href="https://api.waianan.com/sign-up?aff=4I00" target="_blank" rel="noopener">https://api.waianan.com/sign-up?aff=4I00</a><br><br>' +
       '<strong>🔒 nodex 暂停注册</strong><br>' +
-      'nodex 目前暂停注册，等恢复后再看后续情况。',
-    type: 'update',
-  },
-  {
-    id: '20261125_01',
-    date: '2026-11-25',
-    title: '新增签到站：卡扣',
-    content: '<strong>✅ 新增签到站：卡扣（有条件签到）</strong><br>' +
-      '注册赠送 0.36 元；需在<strong>电脑上第一次安装【卡扣AI 管家】客户端</strong>并注册登录，登录后使用 1 次 AI 服务（例如连接 Codex 后调用一次）可获得 <strong>5 元额度</strong>。<br>' +
+      'nodex 目前暂停注册，等恢复后再看后续情况。<br><br>' +
+      '<strong>✅ 新增签到站：卡扣（有条件签到）</strong><br>' +
+      '注册赠送 0.36 元；需在电脑上第一次安装【卡扣AI 管家】客户端并注册登录，登录后使用 1 次 AI 服务（例如连接 Codex 后调用一次）可获得 5 元额度。<br>' +
       '签到：网页签到 0.15，客户端签到 0.3。<br>' +
       '<strong>⚠️ 注意</strong>：这家不能破限，剧情向 RP 可以。<br>' +
       '<a href="https://kakouai.com/register?aff=HGCT5SXZS2J6" target="_blank" rel="noopener">https://kakouai.com/register?aff=HGCT5SXZS2J6</a>',
-    type: 'newsite',
+    type: 'update',
   },
   {
-    id: '20261124_02',
+    id: '20261124_01',
     date: '2026-11-24',
-    title: '新增签到站：玖时',
-    content: '<strong>✅ 新增签到站：玖时（有条件签到）</strong><br>' +
+    title: '新增签到站 初雪 / 双子星 / 玖时',
+    content: '<strong>✅ 新增签到站：初雪</strong><br>' +
+      '注册送 2.5，有签到（刚签到是 0.49）。开业福利：4a / 3.8flash 0.08，新站子。<br>' +
+      '<a href="https://thefirstsnow.top/sign-up?aff=i0Y7" target="_blank" rel="noopener">https://thefirstsnow.top/sign-up?aff=i0Y7</a><br><br>' +
+      '<strong>✅ 新增签到站：双子星</strong><br>' +
+      '注册送 30 额度 + 50 次模型使用（50 次 7 天内有效），每天登录送 5 次次数；只有哈基米（比例 1:10），有抗截断模型。参考价格：3.8 是 0.02、太子 0.4。<br>' +
+      '<a href="https://www.onemodel8.com/register?invite=53441909" target="_blank" rel="noopener">https://www.onemodel8.com/register?invite=53441909</a><br><br>' +
+      '<strong>✅ 新增签到站：玖时（有条件签到）</strong><br>' +
       '注册送 1，累计充值 2 可开签到。<br>' +
       '参考价格：4h 0.04、k克 0.195、3.8flash 0.038。<br>' +
       '<a href="https://api.jiushi.xin/register?aff=wjtg" target="_blank" rel="noopener">https://api.jiushi.xin/register?aff=wjtg</a>',
     type: 'newsite',
   },
   {
-    id: '20261124_01',
-    date: '2026-11-24',
-    title: '新增签到站 初雪 / 双子星',
-    content: '<strong>✅ 新增签到站：初雪</strong><br>' +
-      '注册送 2.5，有签到（刚签到是 0.49）。开业福利：4a / 3.8flash 0.08，新站子。<br>' +
-      '<a href="https://thefirstsnow.top/sign-up?aff=i0Y7" target="_blank" rel="noopener">https://thefirstsnow.top/sign-up?aff=i0Y7</a><br><br>' +
-      '<strong>✅ 新增签到站：双子星</strong><br>' +
-      '注册送 30 额度 + 50 次模型使用（50 次 7 天内有效），每天登录送 5 次次数；只有哈基米（比例 1:10），有抗截断模型。参考价格：3.8 是 0.02、太子 0.4。<br>' +
-      '<a href="https://www.onemodel8.com/register?invite=53441909" target="_blank" rel="noopener">https://www.onemodel8.com/register?invite=53441909</a>',
-    type: 'newsite',
-  },
-  {
-    id: '20261123_03',
+    id: '20261123_01',
     date: '2026-11-23',
-    title: '站点调整：神秘的酒馆改为充值才开签到、卡皮巴拉取消签到',
-    content: '<strong>📝 神秘的酒馆（改为有条件签到）</strong><br>' +
-      '注册 1，现在需要<strong>充值任意金额才能开启签到</strong>，签到 0～1，给的还挺多（参考：k克 0.25，哈基米 0.0125）。<br>' +
+    title: '新增无签到站 A6Api；神秘的酒馆改为充值才开签到；卡皮巴拉取消签到；萨摩耶 / 小雨 / waner～ 更新',
+    content: '<strong>✅ 新增无签到站：A6Api</strong><br>' +
+      '注册送 0.1 额度，无签到；模型非常多（3000+ 个），渠道也多，挑模型能挑花眼。<br>' +
+      '参考价格：3.8flash 0.02、4h 0.09、小克最低 0.0015。<br>' +
+      '<a href="https://a6api.ai/?auth=register&aff=dRIQ" target="_blank" rel="noopener">https://a6api.ai/?auth=register&aff=dRIQ</a><br><br>' +
+      '<strong>📝 神秘的酒馆（改为有条件签到）</strong><br>' +
+      '注册 1，现在需要充值任意金额才能开启签到，签到 0～1，给的还挺多（参考：k克 0.25，哈基米 0.0125）。<br>' +
       '<a href="https://hb.dockerspeeds.asia/sign-up?aff=rjz6" target="_blank" rel="noopener">https://hb.dockerspeeds.asia/sign-up?aff=rjz6</a><br><br>' +
       '<strong>📝 卡皮巴拉（取消签到，挪到无签到站）</strong><br>' +
       '现在没有签到了，注册送 2。<br>' +
-      '<a href="https://kapibala.asia/sign-up?aff=uBiO" target="_blank" rel="noopener">https://kapibala.asia/sign-up?aff=uBiO</a>',
-    type: 'update',
-  },
-  {
-    id: '20261123_02',
-    date: '2026-11-23',
-    title: '新增无签到站：A6Api',
-    content: '<strong>✅ 新增无签到站：A6Api</strong><br>' +
-      '注册送 0.1 额度，无签到；<strong>模型非常多（3000+ 个）</strong>，渠道也多，挑模型能挑花眼。<br>' +
-      '参考价格：3.8flash 0.02、4h 0.09、小克最低 0.0015。<br>' +
-      '<a href="https://a6api.ai/?auth=register&aff=dRIQ" target="_blank" rel="noopener">https://a6api.ai/?auth=register&aff=dRIQ</a>',
-    type: 'newsite',
-  },
-  {
-    id: '20261123_01',
-    date: '2026-11-23',
-    title: '新增签到站 萨摩耶 / 小雨；waner～签到额度更新',
-    content: '<strong>✅ 新增签到站：萨摩耶</strong><br>' +
+      '<a href="https://kapibala.asia/sign-up?aff=uBiO" target="_blank" rel="noopener">https://kapibala.asia/sign-up?aff=uBiO</a><br><br>' +
+      '<strong>✅ 新增签到站：萨摩耶</strong><br>' +
       '走邀请进群绑定领试吃 1（群号 <code>727231938</code>）；签到额度是递增的，今天 0.02、明天 0.04 这样。活动期间价格：4a 0.06，3.8 0.008，4n 0.06，4h 0.04。<br>' +
       '<a href="https://samoyeye.com/sign-up?aff=YNqN" target="_blank" rel="noopener">https://samoyeye.com/sign-up?aff=YNqN</a><br><br>' +
       '<strong>✅ 新增签到站：小雨（有条件签到）</strong><br>' +
@@ -207,9 +159,9 @@ const ANNOUNCEMENTS = [
     type: 'newsite',
   },
   {
-    id: '20261122_04',
+    id: '20261122_01',
     date: '2026-11-22',
-    title: '新增签到站 waner～（爱玩）、无签到站 51；易辞寻更换为风辞云',
+    title: '新增 waner～ / 51；易辞寻更换为风辞云；Ainzy 改名云猫；新增 she / 灰白云 / dsh / 芝士',
     content: '<strong>✅ 新增签到站：waner～（爱玩）</strong><br>' +
       '注册 2，有签到；签到额度只能用 free 分组，free 分组里有哈基米 3.8flash/4n 和 4h。<br>' +
       '<a href="https://api.aiwanai.cc/sign-up?aff=tnZg" target="_blank" rel="noopener">https://api.aiwanai.cc/sign-up?aff=tnZg</a><br><br>' +
@@ -218,36 +170,15 @@ const ANNOUNCEMENTS = [
       '<a href="https://51ai.io/register?aff=RKY89T7HJPSF" target="_blank" rel="noopener">https://51ai.io/register?aff=RKY89T7HJPSF</a><br><br>' +
       '<strong>📝 站子更换：易辞寻 → 风辞云</strong><br>' +
       '易辞寻站子已废弃，换成了风辞云：注册送 12.5，签到区间 ¥0.10 - ¥0.60，连续 7 天额外 ¥0.50。<br>' +
-      '<a href="https://ezch.xydaim.cn/register?aff=7UHPDFVCTFY5" target="_blank" rel="noopener">https://ezch.xydaim.cn/register?aff=7UHPDFVCTFY5</a>',
-    type: 'newsite',
-  },
-  {
-    id: '20261122_03',
-    date: '2026-11-22',
-    title: '站点更新：Ainzy 改名云猫，改为签到站',
-    content: '<strong>📝 云猫（原 Ainzy）</strong><br>' +
+      '<a href="https://ezch.xydaim.cn/register?aff=7UHPDFVCTFY5" target="_blank" rel="noopener">https://ezch.xydaim.cn/register?aff=7UHPDFVCTFY5</a><br><br>' +
+      '<strong>📝 云猫（原 Ainzy）</strong><br>' +
       '之前的无签到站 Ainzy 改名为云猫，现在是签到站：需充任意金额才能开启签到，进群 <code>314058103</code> 绑定签到。<br>' +
       '新链接：<a href="https://hk.ainzy.net/sign-up?aff=zJec" target="_blank" rel="noopener">https://hk.ainzy.net/sign-up?aff=zJec</a><br>' +
-      '<strong>⚠️ 注意</strong>：进不去可开梯。',
-    type: 'update',
-  },
-  {
-    id: '20261122_02',
-    date: '2026-11-22',
-    title: '新增签到站 she / 易辞寻',
-    content: '<strong>✅ 新增签到站：she</strong><br>' +
+      '<strong>⚠️ 注意</strong>：进不去可开梯。<br><br>' +
+      '<strong>✅ 新增签到站：she</strong><br>' +
       '注册送 1，有签到。<br>' +
       '<a href="https://www.sheapi.top/sign-up?aff=c0ta" target="_blank" rel="noopener">https://www.sheapi.top/sign-up?aff=c0ta</a><br><br>' +
-      '<strong>✅ 新增签到站：易辞寻</strong><br>' +
-      '进群 <code>1135761090</code>；进不去可开梯。（现已废弃，换成风辞云）<br>' +
-      '<a href="https://acf.xydaim.cn/sign-up?aff=ImRx" target="_blank" rel="noopener">https://acf.xydaim.cn/sign-up?aff=ImRx</a>',
-    type: 'newsite',
-  },
-  {
-    id: '20261122_01',
-    date: '2026-11-22',
-    title: '新增签到站 灰白云、无签到站 dsh / 芝士',
-    content: '<strong>✅ 新增签到站：灰白云</strong><br>' +
+      '<strong>✅ 新增签到站：灰白云</strong><br>' +
       '邀请链接注册 1.5，每日签到固定 1，连签三天 +0.88。<br>' +
       '<a href="https://apis.yinlvai.cn/auth/register?code=wQcGHuoQ" target="_blank" rel="noopener">https://apis.yinlvai.cn/auth/register?code=wQcGHuoQ</a><br><br>' +
       '<strong>✅ 新增无签到站：dsh</strong><br>' +
@@ -259,22 +190,16 @@ const ANNOUNCEMENTS = [
     type: 'newsite',
   },
   {
-    id: '20261121_02',
+    id: '20261121_01',
     date: '2026-11-21',
-    title: '新增签到站 mq / 卡皮巴拉',
+    title: '新增签到站 mq / 卡皮巴拉 / 神秘的酒馆、无签到站 一枝春 / kevo；castorice 更正、长春叙链接更换',
     content: '<strong>✅ 新增签到站：mq</strong><br>' +
       '0.5 试吃，有签到。<br>' +
       '<a href="https://modelmq.top/sign-up?aff=SCcg" target="_blank" rel="noopener">https://modelmq.top/sign-up?aff=SCcg</a><br><br>' +
       '<strong>✅ 新增签到站：卡皮巴拉（有条件签到）</strong><br>' +
       '注册送 2，充任意金额开启签到。（现已取消签到，挪到无签到站）<br>' +
-      '<a href="https://kapibala.asia/sign-up?aff=uBiO" target="_blank" rel="noopener">https://kapibala.asia/sign-up?aff=uBiO</a>',
-    type: 'newsite',
-  },
-  {
-    id: '20261121_01',
-    date: '2026-11-21',
-    title: '新增签到站 神秘的酒馆、无签到站 一枝春 / kevo；castorice 更正、长春叙链接更换',
-    content: '<strong>✅ 新增签到站：神秘的酒馆</strong><br>' +
+      '<a href="https://kapibala.asia/sign-up?aff=uBiO" target="_blank" rel="noopener">https://kapibala.asia/sign-up?aff=uBiO</a><br><br>' +
+      '<strong>✅ 新增签到站：神秘的酒馆</strong><br>' +
       '注册 1，签到 0～1，给的还挺多（参考：k克 0.25，哈基米 0.0125）。（现已改为充值任意金额才开签到）<br>' +
       '<a href="https://hb.dockerspeeds.asia/sign-up?aff=rjz6" target="_blank" rel="noopener">https://hb.dockerspeeds.asia/sign-up?aff=rjz6</a><br><br>' +
       '<strong>✅ 新增无签到站：一枝春</strong><br>' +
@@ -345,19 +270,13 @@ const ANNOUNCEMENTS = [
     type: 'newsite',
   },
   {
-    id: '20261113_02',
-    date: '2026-11-13',
-    title: '新增签到站：橘子',
-    content: '<strong>✅ 新增签到站：橘子（有条件签到）</strong><br>' +
-      '试吃 1，进群奖励 1.5；签到需要当日调用满 5 次才能签。<br>' +
-      '<a href="https://ai.juziai.cc/sign-up?aff=WacG" target="_blank" rel="noopener">https://ai.juziai.cc/sign-up?aff=WacG</a>',
-    type: 'newsite',
-  },
-  {
     id: '20261113_01',
     date: '2026-11-13',
-    title: '新增签到站 stoneAPI、纯公益站星见雅；缘起暂停注册',
-    content: '<strong>✅ 新增签到站：stoneAPI（有条件签到）</strong><br>' +
+    title: '新增签到站 橘子 / stoneAPI、纯公益站星见雅；缘起暂停注册',
+    content: '<strong>✅ 新增签到站：橘子（有条件签到）</strong><br>' +
+      '试吃 1，进群奖励 1.5；签到需要当日调用满 5 次才能签。<br>' +
+      '<a href="https://ai.juziai.cc/sign-up?aff=WacG" target="_blank" rel="noopener">https://ai.juziai.cc/sign-up?aff=WacG</a><br><br>' +
+      '<strong>✅ 新增签到站：stoneAPI（有条件签到）</strong><br>' +
       '需要充 5r 或者邀请满人才能开签到。签到一次给 0.1～0.3（参考：哈基米 3.8flash 0.01、太子 0.08、小克 0.08）。<br>' +
       '<a href="https://stoneapi.cn/sign-up?aff=OI62" target="_blank" rel="noopener">https://stoneapi.cn/sign-up?aff=OI62</a><br><br>' +
       '<strong>✅ 新增纯公益站：星见雅</strong><br>' +
@@ -383,23 +302,15 @@ const ANNOUNCEMENTS = [
     type: 'newsite',
   },
   {
-    id: '20261111_02',
+    id: '20261111_01',
     date: '2026-11-11',
-    title: '💬 API站子分享交流群；新增签到站南北绿豆',
+    title: '💬 API站子分享交流群；新增签到站 南北绿豆 / 初恋、无签到站 AnAn；HFAPI 不推荐',
     content: '<strong>💬 API站子分享交流群</strong><br>' +
       '欢迎加入 API 站子分享交流群：<code>1131821929</code>，一起交流探讨、获取最新站子信息。<br><br>' +
       '<strong>✅ 新增签到站：南北绿豆</strong><br>' +
       '试吃 1r，每日签到 0.1～1。<br>' +
       '<strong>⚠️ 注意</strong>：注册后会被封号，需要进通知群 <code>1131935290</code> 报 ID 审核解封，解封后才能用。<br>' +
-      '<a href="https://98ntl.com/sign-up?aff=ZPnJ" target="_blank" rel="noopener">https://98ntl.com/sign-up?aff=ZPnJ</a>',
-    type: 'newsite',
-  },
-  {
-    id: '20261111_01',
-    date: '2026-11-11',
-    title: '💬 API站子分享交流群；新增签到站初恋、无签到站 AnAn；HFAPI 不推荐',
-    content: '<strong>💬 API站子分享交流群</strong><br>' +
-      '欢迎加入 API 站子分享交流群：<code>1131821929</code>，一起交流探讨、获取最新站子信息。<br><br>' +
+      '<a href="https://98ntl.com/sign-up?aff=ZPnJ" target="_blank" rel="noopener">https://98ntl.com/sign-up?aff=ZPnJ</a><br><br>' +
       '<strong>✅ 新增签到站：初恋</strong><br>' +
       '注册送 60，签到 10 左右（参考：3.8flash 是 3，太子 10），额度大方。<br>' +
       '<a href="https://api.hicode.me/sign-up?aff=ZKYc" target="_blank" rel="noopener">https://api.hicode.me/sign-up?aff=ZKYc</a><br><br>' +
@@ -414,23 +325,9 @@ const ANNOUNCEMENTS = [
     type: 'newsite',
   },
   {
-    id: '20261109_02',
-    date: '2026-11-09',
-    title: '💬 API站子分享交流群；新增签到站 zooAPI、纯公益站小水管',
-    content: '<strong>💬 API站子分享交流群</strong><br>' +
-      '欢迎加入 API 站子分享交流群：<code>1131821929</code>，一起交流探讨、获取最新站子信息。<br><br>' +
-      '<strong>✅ 新增签到站：zooAPI</strong><br>' +
-      '注册送 0.5，签到送得特别多（签到比注册送的还多），模型很全（参考太子 0.08、小克 0.06），非常大方。<br>' +
-      '<a href="https://zooapi.gfkfqtcx.com/sign-up?aff=Qwse" target="_blank" rel="noopener">https://zooapi.gfkfqtcx.com/sign-up?aff=Qwse</a><br><br>' +
-      '<strong>✅ 新增纯公益站：小水管</strong><br>' +
-      '可爽玩 DeepSeek v4.1、Gemini 3.1/3.5 flash，还有生图生视频模型以及语音模型等。<br>' +
-      '<a href="https://api.pie-xian.com/sign-up?aff=aDz0eZ" target="_blank" rel="noopener">https://api.pie-xian.com/sign-up?aff=aDz0eZ</a>',
-    type: 'newsite',
-  },
-  {
     id: '20261109_01',
     date: '2026-11-09',
-    title: '💬 API站子分享交流群；新增 HFAPI、汐的API、织云；catAPI 停止注册',
+    title: '💬 API站子分享交流群；新增 HFAPI / 汐的API / 织云 / zooAPI / 小水管；catAPI 停止注册',
     content: '<strong>💬 API站子分享交流群</strong><br>' +
       '欢迎加入 API 站子分享交流群：<code>1131821929</code>，一起交流探讨、获取最新站子信息。<br><br>' +
       '<strong>✅ 新增纯公益站：HFAPI</strong><br>' +
@@ -443,6 +340,12 @@ const ANNOUNCEMENTS = [
       '<strong>✅ 新增签到站：织云</strong><br>' +
       '模型很全，签到给得比较大方，可以攒签到然后爽吃。<br>' +
       '<a href="https://zhiyunapi.cc/register?aff=jVwg" target="_blank" rel="noopener">https://zhiyunapi.cc/register?aff=jVwg</a><br><br>' +
+      '<strong>✅ 新增签到站：zooAPI</strong><br>' +
+      '注册送 0.5，签到送得特别多（签到比注册送的还多），模型很全（参考太子 0.08、小克 0.06），非常大方。<br>' +
+      '<a href="https://zooapi.gfkfqtcx.com/sign-up?aff=Qwse" target="_blank" rel="noopener">https://zooapi.gfkfqtcx.com/sign-up?aff=Qwse</a><br><br>' +
+      '<strong>✅ 新增纯公益站：小水管</strong><br>' +
+      '可爽玩 DeepSeek v4.1、Gemini 3.1/3.5 flash，还有生图生视频模型以及语音模型等。<br>' +
+      '<a href="https://api.pie-xian.com/sign-up?aff=aDz0eZ" target="_blank" rel="noopener">https://api.pie-xian.com/sign-up?aff=aDz0eZ</a><br><br>' +
       '<strong>🔒 catAPI 已停止注册</strong>',
     type: 'newsite',
   },
@@ -503,20 +406,9 @@ const ANNOUNCEMENTS = [
     type: 'notice',
   },
   {
-    id: '20261104_02',
-    date: '2026-11-04',
-    title: '新增站点：缘起；未完/幕间/漫聊不再推荐',
-    content: '<strong>✅ 新增签到站：缘起</strong><br>' +
-      '每日签到 8～42 白银（100:1 换算），还有连续签到奖励和各种古风小游戏，很有古代江湖的感觉。可兑换角色卡解锁人物剧情，很有特色。<br>' +
-      '<a href="https://origin.nemodesk.top/sign-up?aff=DPr1" target="_blank" rel="noopener">https://origin.nemodesk.top/sign-up?aff=DPr1</a><br><br>' +
-      '<strong>⚠️ 未完 / 漫聊不再推荐</strong><br>' +
-      '签到额度只能当日使用无法攒签到，且主要是模型蠢蠢的，不再推荐。',
-    type: 'update',
-  },
-  {
     id: '20261104_01',
     date: '2026-11-04',
-    title: '新增 4 个站子：未完 / 悠米 / 幕间 / 漫聊',
+    title: '新增 4 个站子：未完 / 悠米 / 幕间 / 漫聊；未完、漫聊不再推荐',
     content: '<strong>未完公益站</strong>（人机恋 airp）<br>' +
       '注册礼 40 点，长期有效；邀请人 +60 点，好友额外 +60 点，邀请奖励长期有效。<br>' +
       '<a href="https://weiwan.me/register?aff=000444" target="_blank" rel="noopener">https://weiwan.me/register?aff=000444</a><br><br>' +
@@ -529,7 +421,9 @@ const ANNOUNCEMENTS = [
       '<strong>漫聊公益站</strong>（人机恋 airp）<br>' +
       '注册礼 60 聊豆，长期有效；邀请人 +120 聊豆，好友额外 +120 聊豆，邀请奖励长期有效。<br>' +
       '<a href="https://manliao.cyou/register?aff=000204" target="_blank" rel="noopener">https://manliao.cyou/register?aff=000204</a><br><br>' +
-      '其中未完、幕间、漫聊是一家的，都适用于人机恋 airp。是新站子，签到额度足（近几天签到额度翻倍），可当公益站，攒额度用。',
+      '其中未完、幕间、漫聊是一家的，都适用于人机恋 airp。是新站子，签到额度足（近几天签到额度翻倍），可当公益站，攒额度用。<br><br>' +
+      '<strong>⚠️ 未完 / 漫聊不再推荐</strong><br>' +
+      '签到额度只能当日使用无法攒签到，且主要是模型蠢蠢的，不再推荐。',
     type: 'newsite',
   },
 ];
