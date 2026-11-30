@@ -18,6 +18,15 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261130_04',
+    date: '2026-11-30',
+    title: '新增无签到站：moyuu',
+    content: '<strong>✅ 新增无签到站：moyuu</strong><br>' +
+      '注册送 0.36，无签到；是个代码站。<br>' +
+      '<a href="https://moyuu.cc/sign-up?aff=O9hG" target="_blank" rel="noopener">https://moyuu.cc/sign-up?aff=O9hG</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261130_03',
     date: '2026-11-30',
     title: '新增签到站：RunToken（焕新版）',
