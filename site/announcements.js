@@ -18,6 +18,19 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261130_02',
+    date: '2026-11-30',
+    title: '新增有条件签到站：奇异果；cccccc 改为签到站；ruachat 爆雷提醒',
+    content: '<strong>✅ 新增签到站：奇异果（有条件签到）</strong><br>' +
+      '进群领试吃 4（群号 <code>1136603252</code>）；<strong>昨日调用次数 ≥ 10 即可签到</strong>。<br>' +
+      '<a href="https://www.qiyiguo.uk/sign-up?aff=qm6V" target="_blank" rel="noopener">https://www.qiyiguo.uk/sign-up?aff=qm6V</a><br><br>' +
+      '<strong>📝 cccccc 改为签到站</strong><br>' +
+      '现在有签到了：每日签到 0.1～0.2，连续签到 7 天奖励 $1，连续 30 天奖励 $5。已从无签到站挪到签到站。<br><br>' +
+      '<strong>⚠️ ruachat 爆雷提醒</strong><br>' +
+      'rua 拿爬虫二改 njj 的数据，还把 njj 放到了站子里，介意的慎用。',
+    type: 'update',
+  },
+  {
     id: '20261130_01',
     date: '2026-11-30',
     title: '新增签到站：星云智联；双子星暂停注册；芋头饭限时开放注册',
