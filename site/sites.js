@@ -680,6 +680,15 @@ const SITES = [
     register: '进群 <code>1136603252</code> 领试吃 4',
     status: 'ok',
   },
+  {
+    name: 'RunToken（焕新版）',
+    category: 'checkin',
+    condition: '',
+    link: 'https://www.runtoken.ai/sign-up?aff=1GZZ',
+    quota: '注册送 0.5；签到 2～20（额度 1 比 1）',
+    note: '签到给得比较多，2～20 区间',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
