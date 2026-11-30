@@ -867,6 +867,16 @@ const SITES = [
     status: 'ok',
   },
 
+  {
+    name: 'moyuu',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://moyuu.cc/sign-up?aff=O9hG',
+    scope: '代码站',
+    quota: '注册送 0.36，无签到',
+    status: 'ok',
+  },
+
   /* ==================== Coding 站 ==================== */
   {
     name: 'Axis ai',
