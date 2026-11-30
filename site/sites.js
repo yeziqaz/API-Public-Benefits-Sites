@@ -599,7 +599,8 @@ const SITES = [
     models: '只有哈基米（比例 1:10）；有抗截断模型',
     quota: '注册送 30 额度 + 50 次模型使用（50 次 7 天内有效）\n每天登录送 5 次次数\n参考价格：3.8 是 0.02、太子是 0.4',
     note: '新站子，次数制和额度制并行，抗截断模型是特色',
-    status: 'ok',
+    status: 'closed',
+    statusText: '暂停注册',
   },
   {
     name: '玖时',
@@ -648,6 +649,16 @@ const SITES = [
     link: 'https://api.dragonrajai.online/sign-up?aff=1yre',
     quota: '注册送 1.6，有签到',
     note: '新签到站',
+    status: 'ok',
+  },
+  {
+    name: '星云智联',
+    category: 'checkin',
+    condition: '群内绑定机器人签到',
+    link: 'https://xinyunapi.cn/sign-up?aff=jRhH',
+    quota: '群内绑定每日机器人签到；每周还有群内抽奖',
+    register: '需进群绑定每日机器人签到才能签',
+    note: '有公益模型，每周群内抽奖',
     status: 'ok',
   },
 
@@ -754,9 +765,10 @@ const SITES = [
     category: 'nocheckin',
     condition: '',
     link: 'https://api2.yutou.fun/sign-up?aff=1cSH',
-    quota: '注册送 150，无签到',
-    note: '参考：gemini-4h / 3.8flash 一次 4，小克 35 一次',
+    quota: '注册送 150 站内额度（1 比 100），无签到',
+    note: '限时开放注册：11 月 30 日 17:00 ～ 12 月 2 日 23:59\n参考：gemini-4h / 3.8flash 一次 4，小克 35 一次',
     status: 'ok',
+    statusText: '限时开注 11-30 17:00 ~ 12-02 23:59',
   },
 
   {
