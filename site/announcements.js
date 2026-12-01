@@ -21,13 +21,16 @@ const ANNOUNCEMENTS = [
   {
     id: '20261201_01',
     date: '2026-12-01',
-    title: '新增签到站：爱站（12-25 前全站无条件签到）',
+    title: '新增签到站：爱站（12-25 前全站无条件签到）；初雪换域名',
     content: '<strong>✅ 新增签到站：爱站</strong><br>' +
       '进群领 1 试吃（群号 <code>383985872</code>）；签到 0.01～0.2。<br>' +
       '<strong>12 月 25 号前全站无条件开放签到</strong>，25 号后要 1 充 5r 才能开签到，想白嫖的趁早。<br>' +
       '今晚要上 <strong>0.008 的 3.8f</strong> 和 <strong>0.03 的 4a</strong>，价格挺香。<br>' +
-      '<a href="https://loveapi.fun/register?aff=3365B33PGZ3C" target="_blank" rel="noopener">https://loveapi.fun/register?aff=3365B33PGZ3C</a>',
-    type: 'newsite',
+      '<a href="https://loveapi.fun/register?aff=3365B33PGZ3C" target="_blank" rel="noopener">https://loveapi.fun/register?aff=3365B33PGZ3C</a><br><br>' +
+      '<strong>📝 初雪换域名</strong><br>' +
+      '站点从 thefirstsnow.top 换成了 <a href="https://thefirstsnow.net" target="_blank" rel="noopener">https://thefirstsnow.net</a>，注册链接跟着换成：<br>' +
+      '<a href="https://thefirstsnow.net/sign-up?aff=i0Y7" target="_blank" rel="noopener">https://thefirstsnow.net/sign-up?aff=i0Y7</a>',
+    type: 'update',
   },
   {
     id: '20261130_01',
