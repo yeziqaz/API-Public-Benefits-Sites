@@ -586,9 +586,9 @@ const SITES = [
     name: '初雪',
     category: 'checkin',
     condition: '',
-    link: 'https://thefirstsnow.top/sign-up?aff=i0Y7',
+    link: 'https://thefirstsnow.net/sign-up?aff=i0Y7',
     quota: '注册送 2.5，有签到（刚签到是 0.49）\n开业福利：4a / 3.8flash 0.08',
-    note: '新站子',
+    note: '站点换域名了，现在是 https://thefirstsnow.net',
     status: 'ok',
   },
   {
