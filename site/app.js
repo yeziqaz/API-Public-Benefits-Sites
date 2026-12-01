@@ -124,9 +124,23 @@
    * ========================================================= */
   const siteId = (i) => 'site-' + i;
 
-  function renderSummary() {
+  /* 搜索：把站子的所有文字字段拼起来做关键词匹配（空格分隔多个关键词，需全部命中） */
+  const searchText = (s) => [
+    s.name, s.scope, s.models, s.quota, s.register,
+    s.note, s.warn, s.condition, s.statusText, s.inviteCode,
+  ].filter(Boolean).join(' ').toLowerCase();
+
+  const matchSite = (s, words) => {
+    if (!words.length) return true;
+    const hay = searchText(s);
+    return words.every((w) => hay.includes(w));
+  };
+
+  function renderSummary(words) {
     const html = CATEGORIES.map((cat) => {
-      const items = SITES.map((s, i) => ({ s, i })).filter((x) => x.s.category === cat.id);
+      const items = SITES.map((s, i) => ({ s, i }))
+        .filter((x) => x.s.category === cat.id && matchSite(x.s, words));
+      if (words.length && !items.length) return '';
       const names = items.length
         ? items.map(({ s, i }) =>
             `<a href="#${siteId(i)}" data-jump="${siteId(i)}">${esc(s.name)}</a>` +
@@ -135,7 +149,7 @@
         : '<span class="empty">暂无</span>';
       return `<div class="sum-row"><span class="sum-cat">${esc(cat.name)}：</span>${names}</div>`;
     }).join('');
-    $('#summary').innerHTML = html;
+    $('#summary').innerHTML = html || '<div class="sum-row"><span class="empty">没有找到匹配的站子</span></div>';
   }
 
   function field(label, value, cls) {
@@ -172,9 +186,12 @@
       </article>`;
   }
 
-  function renderCategories() {
-    $('#categories').innerHTML = CATEGORIES.map((cat) => {
-      const cards = SITES.map((s, i) => (s.category === cat.id ? siteCard(s, i) : '')).join('');
+  function renderCategories(words) {
+    const blocks = CATEGORIES.map((cat) => {
+      const items = SITES.map((s, i) => ({ s, i }))
+        .filter((x) => x.s.category === cat.id && matchSite(x.s, words));
+      if (words.length && !items.length) return '';
+      const cards = items.map(({ s, i }) => siteCard(s, i)).join('');
       const content = cards ? `<div class="grid">${cards}</div>` : '<p class="empty">暂无</p>';
       return `
         <div class="cat-block" id="cat-${cat.id}" data-cat="${cat.id}">
@@ -182,7 +199,29 @@
           <div class="cat-content">${content}</div>
         </div>`;
     }).join('');
+    $('#categories').innerHTML = blocks || '<p class="empty">没有找到匹配的站子，换个关键词试试</p>';
   }
+
+  // 搜索框
+  const siteSearch = $('#siteSearch');
+  const searchHint = $('#searchHint');
+  function renderSites() {
+    const q = siteSearch ? siteSearch.value.trim().toLowerCase() : '';
+    const words = q ? q.split(/\s+/).filter(Boolean) : [];
+    renderSummary(words);
+    renderCategories(words);
+    if (searchHint) {
+      if (!words.length) {
+        searchHint.hidden = true;
+        searchHint.textContent = '';
+      } else {
+        const n = SITES.filter((s) => matchSite(s, words)).length;
+        searchHint.hidden = false;
+        searchHint.textContent = n ? `找到 ${n} 个匹配的站子` : '没有找到匹配的站子';
+      }
+    }
+  }
+  if (siteSearch) siteSearch.addEventListener('input', renderSites);
 
   // 分类展开/收起
   document.addEventListener('click', (e) => {
@@ -227,8 +266,7 @@
     }
   });
 
-  renderSummary();
-  renderCategories();
+  renderSites();
 
   /* =========================================================
    * 功能二：我的站子备忘录（只存在本机浏览器 localStorage）
