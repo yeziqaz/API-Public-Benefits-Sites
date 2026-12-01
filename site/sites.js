@@ -689,6 +689,17 @@ const SITES = [
     note: '签到给得比较多，2～20 区间',
     status: 'ok',
   },
+  {
+    name: '爱站',
+    category: 'checkin',
+    condition: '',
+    link: 'https://loveapi.fun/register?aff=3365B33PGZ3C',
+    models: '今晚要上 0.008 的 3.8f、0.03 的 4a',
+    quota: '进群送 1，签到 0.01～0.2\n12 月 25 号前全站无条件开放签到',
+    register: '进群 <code>383985872</code> 领 1 试吃',
+    warn: '12 月 25 号后需充 5r 才能开签到',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
