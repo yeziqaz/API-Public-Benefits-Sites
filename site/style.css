@@ -73,6 +73,22 @@ main { max-width: 960px; margin: 0 auto; padding: 16px; }
 .hint { color: var(--muted); font-size: .85rem; margin: 4px 0 10px; }
 .section-title { font-size: 1.25rem; margin: 22px 0 10px; }
 
+/* 站子搜索框 */
+.search-bar { margin-bottom: 6px; }
+.search-bar input {
+  width: 100%; padding: 12px 16px;
+  border: 1px solid var(--line); border-radius: 14px;
+  background: var(--card); color: var(--text);
+  font-size: 16px; font-family: inherit;
+  -webkit-appearance: none; appearance: none;
+}
+.search-bar input::placeholder { color: var(--muted); }
+.search-bar input:focus {
+  outline: none; border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-soft);
+}
+#searchHint { margin: 0 0 12px; }
+
 /* 汇总 */
 .sum-row { padding: 8px 0; border-top: 1px dashed var(--line); }
 .sum-row:first-of-type { border-top: none; }
