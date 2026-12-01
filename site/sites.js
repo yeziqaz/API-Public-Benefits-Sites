@@ -5,7 +5,7 @@
  * 新增一个站子 → 汇总名单和分类卡片会同时出现，不用改 index.html。
  * 名字的先后顺序 = 下面 SITES 里写的先后顺序。
  *
- * 新增站子：复制一整段 { ... }, 粘贴进 SITES，改内容即可。
+ * 新增站子：复制一整段 { ... }, 粘贴进 SITES, 改内容即可。
  * 不需要的字段可以直接删掉或留空 '', 空字段页面上不会显示。
  *
  * 字段说明：
@@ -58,6 +58,17 @@ const SITES = [
     link: 'https://27api.com/register?aff=NVS4HLJ3S837',
     quota: '微信小程序看广告得额度，每条广告 10，每天能看 15 次',
     note: '公益站',
+    status: 'ok',
+  },
+  {
+    name: 'hiyo',
+    category: 'pure',
+    condition: '',
+    link: 'https://free.hiyo.top/register?aff=YFZEEMXJNKR6',
+    models: '只有 GPT 模型',
+    quota: '注册送 5，签到 3',
+    register: 'GitHub 注册',
+    note: '免费代码站，无充值入口',
     status: 'ok',
   },
 
@@ -695,9 +706,8 @@ const SITES = [
     condition: '',
     link: 'https://loveapi.fun/register?aff=3365B33PGZ3C',
     models: '今晚要上 0.008 的 3.8f、0.03 的 4a',
-    quota: '进群送 1，签到 0.01～0.2\n12 月 25 号前全站无条件开放签到',
+    quota: '进群送 1，签到 0.01～0.2',
     register: '进群 <code>383985872</code> 领 1 试吃',
-    warn: '12 月 25 号后需充 5r 才能开签到',
     status: 'ok',
   },
 
