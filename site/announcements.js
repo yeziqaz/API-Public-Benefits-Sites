@@ -19,6 +19,17 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261201_01',
+    date: '2026-12-01',
+    title: '新增签到站：爱站（12-25 前全站无条件签到）',
+    content: '<strong>✅ 新增签到站：爱站</strong><br>' +
+      '进群领 1 试吃（群号 <code>383985872</code>）；签到 0.01～0.2。<br>' +
+      '<strong>12 月 25 号前全站无条件开放签到</strong>，25 号后要 1 充 5r 才能开签到，想白嫖的趁早。<br>' +
+      '今晚要上 <strong>0.008 的 3.8f</strong> 和 <strong>0.03 的 4a</strong>，价格挺香。<br>' +
+      '<a href="https://loveapi.fun/register?aff=3365B33PGZ3C" target="_blank" rel="noopener">https://loveapi.fun/register?aff=3365B33PGZ3C</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261130_01',
     date: '2026-11-30',
     title: '新增 星云智联 / RunToken / 奇异果 / moyuu；cccccc 改签到站；双子星暂停注册；芋头饭限时开注；ruachat 爆雷提醒',
@@ -46,10 +57,16 @@ const ANNOUNCEMENTS = [
     type: 'update',
   },
   {
-    id: '20261128_02',
+    id: '20261128_01',
     date: '2026-11-28',
-    title: '新增无签到站 ccccccc；星期五 / 大肘子暂停注册；星期五换域名；萨摩耶改站内签到',
-    content: '<strong>✅ 新增无签到站：ccccccc</strong><br>' +
+    title: '新增签到站 fox / 龙族；新增无签到站 ccccccc；星期五 / 大肘子暂停注册；星期五换域名；萨摩耶改站内签到',
+    content: '<strong>✅ 新增签到站：fox</strong><br>' +
+      '进群领试吃 5（群号 <code>1104376762</code>），每日签到 0.1。参考价格：克 0.15、太子 0.048，挺划算。<br>' +
+      '<a href="https://api.foxapi.chat/sign-up?aff=hkVoiq" target="_blank" rel="noopener">https://api.foxapi.chat/sign-up?aff=hkVoiq</a><br><br>' +
+      '<strong>✅ 新增签到站：龙族</strong><br>' +
+      '注册送 1.6，有签到。<br>' +
+      '<a href="https://api.dragonrajai.online/sign-up?aff=1yre" target="_blank" rel="noopener">https://api.dragonrajai.online/sign-up?aff=1yre</a><br><br>' +
+      '<strong>✅ 新增无签到站：ccccccc</strong><br>' +
       '注册送 1r，无签到。群内福利好，群主经常在群里抽奖 / 聊天。<br>' +
       '聊天群 <code>1127936142</code>，通知群 <code>613833653</code>。<br>' +
       '<a href="https://cf.dzhsmartai.com/register?aff=Y58BK4G7AT6C" target="_blank" rel="noopener">https://cf.dzhsmartai.com/register?aff=Y58BK4G7AT6C</a><br><br>' +
@@ -61,18 +78,6 @@ const ANNOUNCEMENTS = [
       '<strong>📝 萨摩耶改为站内签到</strong><br>' +
       '签到不用再去群里了，改成站内签到，需要先在站内绑定 QQ 邮箱。',
     type: 'update',
-  },
-  {
-    id: '20261128_01',
-    date: '2026-11-28',
-    title: '新增签到站：fox / 龙族',
-    content: '<strong>✅ 新增签到站：fox</strong><br>' +
-      '进群领试吃 5（群号 <code>1104376762</code>），每日签到 0.1。参考价格：克 0.15、太子 0.048，挺划算。<br>' +
-      '<a href="https://api.foxapi.chat/sign-up?aff=hkVoiq" target="_blank" rel="noopener">https://api.foxapi.chat/sign-up?aff=hkVoiq</a><br><br>' +
-      '<strong>✅ 新增签到站：龙族</strong><br>' +
-      '注册送 1.6，有签到。<br>' +
-      '<a href="https://api.dragonrajai.online/sign-up?aff=1yre" target="_blank" rel="noopener">https://api.dragonrajai.online/sign-up?aff=1yre</a>',
-    type: 'newsite',
   },
   {
     id: '20261127_01',
