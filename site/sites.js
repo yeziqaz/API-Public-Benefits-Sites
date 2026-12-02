@@ -5,7 +5,7 @@
  * 新增一个站子 → 汇总名单和分类卡片会同时出现，不用改 index.html。
  * 名字的先后顺序 = 下面 SITES 里写的先后顺序。
  *
- * 新增站子：复制一整段 { ... }, 粘贴进 SITES, 改内容即可。
+ * 新增站子：复制一整段 { ... }, 粘贴进 SITES，改内容即可。
  * 不需要的字段可以直接删掉或留空 '', 空字段页面上不会显示。
  *
  * 字段说明：
@@ -895,6 +895,19 @@ const SITES = [
     link: 'https://moyuu.cc/sign-up?aff=O9hG',
     scope: '代码站',
     quota: '注册送 0.36，无签到',
+    status: 'ok',
+  },
+
+  {
+    name: '雍和',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://a.12300.top/register?aff=W63JW874ZZQD',
+    models: '只有国模：GLM / DeepSeek / Kimi',
+    quota: '注册送 100；邀请 1 个好友自动到账 10 余额',
+    register: '官方 QQ 群 <code>746665061</code>',
+    note: '只有国模，额度可以囤着慢慢用',
+    warn: '注册送 100 的活动倒计时 3 天后取消，想囤的趁早',
     status: 'ok',
   },
 
