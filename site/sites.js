@@ -136,6 +136,15 @@ const SITES = [
     status: 'ok',
   },
   {
+    name: '聚萌岛',
+    category: 'checkin',
+    condition: '',
+    link: 'https://jumengai.de5.net/sign-up?aff=BWOJ',
+    quota: '注册送 1，签到 0.1 左右',
+    note: '和聚梦是同一家的站子',
+    status: 'ok',
+  },
+  {
     name: 'nodex',
     category: 'checkin',
     condition: '',
