@@ -21,7 +21,7 @@ const ANNOUNCEMENTS = [
   {
     id: '20261202_01',
     date: '2026-12-02',
-    title: '新增无签到站 雍和 / 若恒',
+    title: '新增无签到站 雍和 / 若恒；双子星爆瓜提醒',
     content: '<strong>✅ 新增无签到站：雍和</strong><br>' +
       '注册送 <strong>100</strong>，邀请 1 个好友自动到账 <strong>10 余额</strong>；只有国模（GLM / DeepSeek / Kimi），额度可以囤着慢慢用。<br>' +
       '<strong>⚠️ 注册送 100 的活动倒计时 3 天后取消</strong>，想囤的趁早，邀请好友也还来得及。<br>' +
@@ -29,8 +29,10 @@ const ANNOUNCEMENTS = [
       '<a href="https://a.12300.top/register?aff=W63JW874ZZQD" target="_blank" rel="noopener">https://a.12300.top/register?aff=W63JW874ZZQD</a><br><br>' +
       '<strong>✅ 新增无签到站：若恒</strong><br>' +
       '试吃 8$，无签到；充值后可以免费用 DeepSeek。群号 <code>1104937491</code>，每周一会有福利分组。<br>' +
-      '<a href="https://gaoruoheng.top/sign-up?aff=kijY" target="_blank" rel="noopener">https://gaoruoheng.top/sign-up?aff=kijY</a>',
-    type: 'newsite',
+      '<a href="https://gaoruoheng.top/sign-up?aff=kijY" target="_blank" rel="noopener">https://gaoruoheng.top/sign-up?aff=kijY</a><br><br>' +
+      '<strong>⚠️ 双子星爆瓜</strong><br>' +
+      '双子星今天出瓜了：主要是<strong>管理员方面的瓜</strong>，另外还有<strong>酒馆不兼容</strong>和<strong>福利相关</strong>的问题，站子目前也还是暂停注册状态，介意的先别碰。',
+    type: 'update',
   },
   {
     id: '20261201_01',
