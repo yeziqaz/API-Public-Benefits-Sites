@@ -924,6 +924,15 @@ const SITES = [
     status: 'ok',
   },
 
+  {
+    name: 'ekan8',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://api.ekanw.com/sign-up?aff=zGW4',
+    quota: '试吃 1，无签到',
+    status: 'ok',
+  },
+
   /* ==================== Coding 站 ==================== */
   {
     name: 'Axis ai',
