@@ -19,6 +19,17 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261202_01',
+    date: '2026-12-02',
+    title: '新增无签到站：雍和（注册送 100，活动 3 天后取消）',
+    content: '<strong>✅ 新增无签到站：雍和</strong><br>' +
+      '注册送 <strong>100</strong>，邀请 1 个好友自动到账 <strong>10 余额</strong>；只有国模（GLM / DeepSeek / Kimi），额度可以囤着慢慢用。<br>' +
+      '<strong>⚠️ 注册送 100 的活动倒计时 3 天后取消</strong>，想囤的趁早，邀请好友也还来得及。<br>' +
+      '官方 QQ 群：<code>746665061</code><br>' +
+      '<a href="https://a.12300.top/register?aff=W63JW874ZZQD" target="_blank" rel="noopener">https://a.12300.top/register?aff=W63JW874ZZQD</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261201_01',
     date: '2026-12-01',
     title: '新增纯公益站 hiyo；新增签到站 爱站（已取消签到限制）；初雪换域名',
