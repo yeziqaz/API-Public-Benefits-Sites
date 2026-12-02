@@ -911,6 +911,18 @@ const SITES = [
     status: 'ok',
   },
 
+  {
+    name: '若恒',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://gaoruoheng.top/sign-up?aff=kijY',
+    models: '充值后免费用 DeepSeek',
+    quota: '试吃 8$，无签到',
+    register: '进群 <code>1104937491</code>',
+    note: '每周一会有福利分组',
+    status: 'ok',
+  },
+
   /* ==================== Coding 站 ==================== */
   {
     name: 'Axis ai',
