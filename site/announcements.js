@@ -21,11 +21,14 @@ const ANNOUNCEMENTS = [
   {
     id: '20261204_01',
     date: '2026-12-04',
-    title: '新增签到站：回声（注册调用 15 + 加群 5 + 签到 0.1 以上）',
+    title: '新增签到站 回声；新增无签到站 生图小站',
     content: '<strong>✅ 新增签到站：回声</strong><br>' +
       '走邀请链接注册并调用送 <strong>15</strong>，加群再送 <strong>5</strong>，签到 0.1 以上；站内还有抽奖。<br>' +
       '官方 QQ 群：<code>1138661745</code><br>' +
-      '<a href="https://echoapi.net/sign-up?aff=ahH3" target="_blank" rel="noopener">https://echoapi.net/sign-up?aff=ahH3</a>',
+      '<a href="https://echoapi.net/sign-up?aff=ahH3" target="_blank" rel="noopener">https://echoapi.net/sign-up?aff=ahH3</a><br><br>' +
+      '<strong>✅ 新增无签到站：生图小站</strong><br>' +
+      '生图专用站，注册送 10，<strong>能生图 5000 次</strong>，无签到。<br>' +
+      '<a href="https://llm.lyzm.xyz/sign-up?aff=ravH" target="_blank" rel="noopener">https://llm.lyzm.xyz/sign-up?aff=ravH</a>',
     type: 'newsite',
   },
   {
