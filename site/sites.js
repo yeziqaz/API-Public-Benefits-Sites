@@ -940,6 +940,18 @@ const SITES = [
     status: 'ok',
   },
 
+  {
+    name: '生图小站',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://llm.lyzm.xyz/sign-up?aff=ravH',
+    scope: '生图专用站',
+    models: '只有生图',
+    quota: '注册送 10，能生图 5000 次，无签到',
+    note: '专门用来生图，不跑聊天',
+    status: 'ok',
+  },
+
   /* ==================== Coding 站 ==================== */
   {
     name: 'Axis ai',
