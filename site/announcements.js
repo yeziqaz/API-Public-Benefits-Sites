@@ -19,6 +19,16 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261204_01',
+    date: '2026-12-04',
+    title: '新增签到站：回声（注册调用 15 + 加群 5 + 签到 0.1 以上）',
+    content: '<strong>✅ 新增签到站：回声</strong><br>' +
+      '走邀请链接注册并调用送 <strong>15</strong>，加群再送 <strong>5</strong>，签到 0.1 以上；站内还有抽奖。<br>' +
+      '官方 QQ 群：<code>1138661745</code><br>' +
+      '<a href="https://echoapi.net/sign-up?aff=ahH3" target="_blank" rel="noopener">https://echoapi.net/sign-up?aff=ahH3</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261202_01',
     date: '2026-12-02',
     title: '新增 雍和 / ekan8 / 聚萌岛；双子星爆瓜提醒',
