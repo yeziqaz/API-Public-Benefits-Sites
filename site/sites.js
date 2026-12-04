@@ -720,6 +720,16 @@ const SITES = [
     register: '进群 <code>383985872</code> 领 1 试吃',
     status: 'ok',
   },
+  {
+    name: '回声',
+    category: 'checkin',
+    condition: '',
+    link: 'https://echoapi.net/sign-up?aff=ahH3',
+    quota: '走邀请链接注册并调用送 15\n加群再送 5\n签到 0.1 以上',
+    register: '加群 <code>1138661745</code> 领 5',
+    note: '站内还有抽奖，福利挺多',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
