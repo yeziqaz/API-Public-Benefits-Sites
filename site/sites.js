@@ -730,6 +730,14 @@ const SITES = [
     note: '站内还有抽奖，福利挺多',
     status: 'ok',
   },
+  {
+    name: '伴伴',
+    category: 'checkin',
+    condition: '',
+    link: 'https://api.banban.help/sign-up?aff=KN5S',
+    quota: '注册送 0.2，有签到',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
