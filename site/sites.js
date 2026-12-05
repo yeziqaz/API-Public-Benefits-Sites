@@ -738,6 +738,15 @@ const SITES = [
     quota: '注册送 0.2，有签到',
     status: 'ok',
   },
+  {
+    name: 'kevo',
+    category: 'checkin',
+    condition: '充值 10 或当日调用满 20 次才能签到',
+    link: 'https://ai.xiaowumin.top/sign-up?aff=uGc9',
+    quota: '注册送 1；签到 0.1～2',
+    note: '之前是无签到站，现在开签到了',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
@@ -863,15 +872,6 @@ const SITES = [
     link: 'https://yizhichun.online/register?aff=WYATWF3CN364',
     quota: '无签到，绑定送 2 额度',
     register: '进群 1127296762 绑定后送 2 额度',
-    status: 'ok',
-  },
-
-  {
-    name: 'kevo',
-    category: 'nocheckin',
-    condition: '',
-    link: 'https://ai.xiaowumin.top/sign-up?aff=uGc9',
-    quota: '注册送 1，无签到',
     status: 'ok',
   },
 
