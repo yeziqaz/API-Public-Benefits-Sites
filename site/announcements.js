@@ -19,6 +19,15 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261205_01',
+    date: '2026-12-05',
+    title: '新增签到站：伴伴',
+    content: '<strong>✅ 新增签到站：伴伴</strong><br>' +
+      '注册送 0.2，有签到。<br>' +
+      '<a href="https://api.banban.help/sign-up?aff=KN5S" target="_blank" rel="noopener">https://api.banban.help/sign-up?aff=KN5S</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261204_01',
     date: '2026-12-04',
     title: '新增签到站 回声；新增无签到站 生图小站',
