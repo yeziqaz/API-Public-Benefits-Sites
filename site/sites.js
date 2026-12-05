@@ -747,6 +747,14 @@ const SITES = [
     note: '之前是无签到站，现在开签到了',
     status: 'ok',
   },
+  {
+    name: '酒栈',
+    category: 'checkin',
+    condition: '当日调用满 10 次才能签到',
+    link: 'https://api.jiuzhan.top/sign-up?aff=DVZg',
+    quota: '注册试吃 2；当日调用满 10 次可签到',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
