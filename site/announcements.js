@@ -21,11 +21,14 @@ const ANNOUNCEMENTS = [
   {
     id: '20261205_01',
     date: '2026-12-05',
-    title: '新增签到站：伴伴',
+    title: '新增签到站：伴伴；kevo 开签到了（有条件签到）',
     content: '<strong>✅ 新增签到站：伴伴</strong><br>' +
       '注册送 0.2，有签到。<br>' +
-      '<a href="https://api.banban.help/sign-up?aff=KN5S" target="_blank" rel="noopener">https://api.banban.help/sign-up?aff=KN5S</a>',
-    type: 'newsite',
+      '<a href="https://api.banban.help/sign-up?aff=KN5S" target="_blank" rel="noopener">https://api.banban.help/sign-up?aff=KN5S</a><br><br>' +
+      '<strong>📝 kevo 开签到了（从无签到站改为签到站）</strong><br>' +
+      '注册送 1，签到 0.1～2；<strong>签到有条件</strong>：充值 10 或当日调用满 20 次才能签。<br>' +
+      '<a href="https://ai.xiaowumin.top/sign-up?aff=uGc9" target="_blank" rel="noopener">https://ai.xiaowumin.top/sign-up?aff=uGc9</a>',
+    type: 'update',
   },
   {
     id: '20261204_01',
