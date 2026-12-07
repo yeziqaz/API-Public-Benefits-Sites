@@ -755,6 +755,23 @@ const SITES = [
     quota: '注册试吃 2；当日调用满 10 次可签到',
     status: 'ok',
   },
+  {
+    name: 'bunana（不拿拿）',
+    category: 'checkin',
+    condition: '',
+    link: 'https://bananacode.online/sign-up?aff=7D2A',
+    quota: '试吃 1.5；签到 0.01～0.5',
+    status: 'ok',
+  },
+  {
+    name: '悦阁',
+    category: 'checkin',
+    condition: '',
+    link: 'https://cn.yuego.top/sign-up?aff=bSdL',
+    models: '有 0.025 左右的 3.8、0.08 的 4a；有抗截断模型',
+    quota: '试吃 1，有签到',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
