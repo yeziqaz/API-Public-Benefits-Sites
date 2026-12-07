@@ -19,6 +19,20 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261208_01',
+    date: '2026-12-08',
+    title: '新增签到站：路明非、不是药神',
+    content: '<strong>✅ 新增签到站：路明非</strong><br>' +
+      '试吃 10 额度（比例 1:10），签到 5 额度；<strong>需要进群找群主领额度</strong>，群主 QQ <code>615894348</code>。<br>' +
+      '现在有 0.2 额度的 3.8、0.3 额度的 4h，后面会上太子那些。<br>' +
+      '<a href="https://lumingfei.cc/sign-up?aff=l0rV" target="_blank" rel="noopener">https://lumingfei.cc/sign-up?aff=l0rV</a><br><br>' +
+      '<strong>✅ 新增签到站：不是药神</strong><br>' +
+      '试吃 2，进群再加 10；签到<strong>每日递增</strong>：第一天 0.1、第二天 0.2、第三天 0.3，依次累加。<br>' +
+      '群号 <code>237079777</code>，邀请码 <code>ALH2EQ6MKR9Q</code>。<br>' +
+      '<a href="https://notyaoshen.com/register?aff=ALH2EQ6MKR9Q" target="_blank" rel="noopener">https://notyaoshen.com/register?aff=ALH2EQ6MKR9Q</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261207_01',
     date: '2026-12-07',
     title: '新增签到站：bunana（不拿拿）、悦阁',
