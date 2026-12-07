@@ -772,6 +772,26 @@ const SITES = [
     quota: '试吃 1，有签到',
     status: 'ok',
   },
+  {
+    name: '路明非',
+    category: 'checkin',
+    condition: '需进群找群主领额度',
+    link: 'https://lumingfei.cc/sign-up?aff=l0rV',
+    models: '现在有 0.2 额度的 3.8、0.3 额度的 4h，后面会上太子等',
+    quota: '试吃 10 额度（比例 1:10）；签到 5 额度',
+    register: '进群找群主 <code>615894348</code> 领额度',
+    status: 'ok',
+  },
+  {
+    name: '不是药神',
+    category: 'checkin',
+    condition: '',
+    link: 'https://notyaoshen.com/register?aff=ALH2EQ6MKR9Q',
+    inviteCode: 'ALH2EQ6MKR9Q',
+    quota: '试吃 2，进群再加 10\n签到每日递增：第一天 0.1、第二天 0.2、第三天 0.3，依次累加',
+    register: '进群 <code>237079777</code> 领 10；邀请码 <code>ALH2EQ6MKR9Q</code>',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
