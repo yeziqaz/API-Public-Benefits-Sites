@@ -19,6 +19,18 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261207_01',
+    date: '2026-12-07',
+    title: '新增签到站：bunana（不拿拿）、悦阁',
+    content: '<strong>✅ 新增签到站：bunana（不拿拿）</strong><br>' +
+      '试吃 1.5，签到 0.01～0.5。<br>' +
+      '<a href="https://bananacode.online/sign-up?aff=7D2A" target="_blank" rel="noopener">https://bananacode.online/sign-up?aff=7D2A</a><br><br>' +
+      '<strong>✅ 新增签到站：悦阁</strong><br>' +
+      '试吃 1，有签到；3.8 是 0.025 左右，4a 有 0.08 的，还有<strong>抗截断模型</strong>。<br>' +
+      '<a href="https://cn.yuego.top/sign-up?aff=bSdL" target="_blank" rel="noopener">https://cn.yuego.top/sign-up?aff=bSdL</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261205_01',
     date: '2026-12-05',
     title: '新增签到站 伴伴 / 酒栈；kevo 开签到了（有条件签到）',
