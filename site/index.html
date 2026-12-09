@@ -61,6 +61,12 @@
     </div>
     <p class="hint" id="searchHint" hidden></p>
 
+    <div class="filters" role="group" aria-label="按状态筛选">
+      <button class="filter-btn active" type="button" data-status="all" aria-pressed="true">全部</button>
+      <button class="filter-btn" type="button" data-status="ok" aria-pressed="false">✅ 现在能用</button>
+      <button class="filter-btn" type="button" data-status="closed" aria-pressed="false">🔒 暂停注册</button>
+    </div>
+
     <div class="card">
       <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px">
         <h2 style="margin:0">站子汇总</h2>
@@ -79,6 +85,14 @@
 
     <h2 class="section-title">站子分类</h2>
     <div id="categories"></div>
+
+    <div class="card notice removed-wrap" id="removedWrap" hidden>
+      <h3 class="notice-toggle">🗑️ 已移除的站子（点开查看）</h3>
+      <div class="notice-content">
+        <p class="hint">这些站子已经跑路或长期失效，只做记录，不再推荐。</p>
+        <ul class="removed-list" id="removedList"></ul>
+      </div>
+    </div>
 
     <div class="card notice">
       <h3 class="notice-toggle">⚠️ 说明</h3>
