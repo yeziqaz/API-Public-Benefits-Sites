@@ -144,11 +144,23 @@
     return true;
   };
 
+  // 分类的精确名字（含「无签到站」这类互相包含的），搜索时优先按分类精确命中
+  const CAT_ALIAS = {};
+  CATEGORIES.forEach((c) => {
+    CAT_ALIAS[c.name.toLowerCase()] = c.id;
+    CAT_ALIAS[c.id.toLowerCase()] = c.id;
+  });
+
+  const matchWord = (s, w) => {
+    const catId = CAT_ALIAS[w];
+    if (catId) return s.category === catId;   // 搜「签到站」只出签到站，不会带上「无签到站」
+    return searchText(s).includes(w);
+  };
+
   const matchSite = (s, words) => {
     if (!passFilter(s)) return false;
     if (!words.length) return true;
-    const hay = searchText(s);
-    return words.every((w) => hay.includes(w));
+    return words.every((w) => matchWord(s, w));
   };
 
   function renderSummary(words) {
