@@ -128,6 +128,7 @@ main { max-width: 960px; margin: 0 auto; padding: 16px; }
 .info { margin: 0; font-size: .9rem; }
 .info dt { color: var(--muted); font-size: .8rem; margin-top: 4px; }
 .info dd { margin: 0; }
+.info dd.pre { white-space: pre-line; }
 .site .checked { color: var(--muted); font-size: .78rem; }
 .site .actions { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
 
@@ -243,3 +244,35 @@ button:focus-visible, select:focus-visible { outline: 2px solid var(--primary); 
 .announcement-panel { position: fixed; right: 16px; bottom: 80px; width: min(420px, calc(100vw - 32px)); max-height: 75dvh; overflow: auto; z-index: 100; }
 .hero { padding-top: 72px; }
 #toast { z-index: 150; }
+
+/* ---------- 状态筛选按钮 ---------- */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-btn {
+  padding: 6px 14px; font-size: .9rem; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: transparent; color: var(--muted);
+  transition: background .15s, color .15s, border-color .15s;
+}
+.filter-btn:hover { border-color: var(--primary); color: var(--primary); }
+.filter-btn.active {
+  background: var(--primary); border-color: var(--primary); color: #fff;
+}
+
+/* ---------- 汇总区底部信息 ---------- */
+.sum-meta {
+  margin-top: 10px; padding-top: 8px;
+  border-top: 1px dashed var(--line);
+  font-size: .8rem; color: var(--muted);
+}
+
+/* ---------- 已移除归档 ---------- */
+.removed-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.removed-list li {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline;
+  padding: 7px 0; border-top: 1px dashed var(--line);
+  font-size: .9rem;
+}
+.removed-list li:first-child { border-top: none; }
+.removed-name { font-weight: 700; text-decoration: line-through; opacity: .8; }
+.removed-date { font-size: .78rem; color: var(--muted); }
+.removed-reason { color: var(--muted); font-size: .85rem; }
