@@ -28,8 +28,11 @@
  *   warn        注意事项（会用橙色高亮）
  *   status      状态：ok 可用 / unstable 不稳定 / closed 暂停注册 / dead 已失效
  *   statusText  状态补充说明（可不填）
- *   checked     最后检查日期（可不填）
+ *   checked     最后检查日期（可不填，填了页面和 README 都会显示）
  * ========================================================= */
+
+/* 数据最后更新时间：改完内容记得一起改这个日期 */
+const DATA_UPDATED = '2026-12-09';
 
 const CATEGORIES = [
   { id: 'pure',      name: '纯公益站',  desc: '无充值入口，仅签到、邀新获取额度' },
@@ -70,6 +73,7 @@ const SITES = [
     register: 'GitHub 注册',
     note: '免费代码站，无充值入口',
     status: 'ok',
+    checked: '2026-12-01',
   },
   {
     name: '77625路由',
@@ -155,13 +159,14 @@ const SITES = [
     quota: '注册送 1，签到 0.1 左右',
     note: '和聚梦是同一家的站子',
     status: 'ok',
+    checked: '2026-12-02',
   },
   {
     name: 'nodex',
     category: 'checkin',
     condition: '',
     link: 'https://nodexapi.it.com/sign-up?aff=H5nt',
-    quota: '签到可得 0.1\n活动 11 月 18 号～20 号晚 8 点～11 点：太子全系列 + 3.8flash 0.02 一次调用',
+    quota: '签到可得 0.1',
     note: '小克好吃。站子数据丢失，都得重新注册；站长很负责，之前签到的额度也给补了，后续稳定下来会开活动',
     warn: '站子暂停注册，等稳定下来再看后续情况',
     status: 'closed',
@@ -305,17 +310,6 @@ const SITES = [
     status: 'ok',
   },
   {
-    name: '芙卡卡',
-    category: 'nocheckin',
-    condition: '',
-    link: 'https://api.fuka.win/sign-up?aff=9Vlt',
-    scope: '适合 airp',
-    models: '龙舌兰和百香果系列模型等，龙舌兰的 gemini3.1 好吃',
-    quota: '无签到，仅有试吃（100 或 150 点，具体额度待确认）',
-    note: '个人比较喜欢吃龙舌兰和百香果系列模型，特别是龙舌兰的 gemini3.1 好吃',
-    status: 'ok',
-  },
-  {
     name: '大肘子',
     category: 'checkin',
     condition: '',
@@ -363,7 +357,7 @@ const SITES = [
     link: 'https://api456.me/sign-up?aff=vGZo',
     scope: '比较适合 airp',
     models: 'DeepSeek / claude / gpt / gemini / glm 等',
-    quota: '限时到 11 月 9 号；邀请链接进可得 15 币',
+    quota: '邀请链接进可得 15 币（限时活动，以站内为准）',
     note: '有版本的神：DeepSeekv3.2 / gemini2.5pro / gemini3.1pro / claudeOpus4.6 / glm5.2，但缺点就是没有新模型',
     status: 'ok',
   },
@@ -622,6 +616,7 @@ const SITES = [
     quota: '注册送 2.5，有签到（刚签到是 0.49）\n开业福利：4a / 3.8flash 0.08',
     note: '站点换域名了，现在是 https://thefirstsnow.net',
     status: 'ok',
+    checked: '2026-12-01',
   },
   {
     name: '双子星',
@@ -731,6 +726,7 @@ const SITES = [
     quota: '进群送 1，签到 0.01～0.2',
     register: '进群 383985872 领 1 试吃',
     status: 'ok',
+    checked: '2026-12-01',
   },
   {
     name: '回声',
@@ -741,6 +737,7 @@ const SITES = [
     register: '加群 1138661745 领 5',
     note: '站内还有抽奖，福利挺多',
     status: 'ok',
+    checked: '2026-12-04',
   },
   {
     name: '伴伴',
@@ -749,6 +746,7 @@ const SITES = [
     link: 'https://api.banban.help/sign-up?aff=KN5S',
     quota: '注册送 0.2，有签到',
     status: 'ok',
+    checked: '2026-12-05',
   },
   {
     name: 'kevo',
@@ -758,6 +756,7 @@ const SITES = [
     quota: '注册送 1；签到 0.1～2',
     note: '之前是无签到站，现在开签到了',
     status: 'ok',
+    checked: '2026-12-05',
   },
   {
     name: '酒栈',
@@ -766,6 +765,7 @@ const SITES = [
     link: 'https://api.jiuzhan.top/sign-up?aff=DVZg',
     quota: '注册试吃 2；当日调用满 10 次可签到',
     status: 'ok',
+    checked: '2026-12-05',
   },
   {
     name: 'bunana（不拿拿）',
@@ -774,6 +774,7 @@ const SITES = [
     link: 'https://bananacode.online/sign-up?aff=7D2A',
     quota: '试吃 1.5；签到 0.01～0.5',
     status: 'ok',
+    checked: '2026-12-07',
   },
   {
     name: '悦阁',
@@ -783,6 +784,7 @@ const SITES = [
     models: '有 0.025 左右的 3.8、0.08 的 4a；有抗截断模型',
     quota: '试吃 1，有签到',
     status: 'ok',
+    checked: '2026-12-07',
   },
   {
     name: '路明非',
@@ -793,6 +795,7 @@ const SITES = [
     quota: '试吃 10 额度（比例 1:10）；签到 5 额度',
     register: '进群找群主 615894348 领额度',
     status: 'ok',
+    checked: '2026-12-08',
   },
   {
     name: '不是药神',
@@ -803,6 +806,7 @@ const SITES = [
     quota: '试吃 2，进群再加 10\n签到每日递增：第一天 0.1、第二天 0.2、第三天 0.3，依次累加',
     register: '进群 237079777 领 10；邀请码 ALH2EQ6MKR9Q',
     status: 'ok',
+    checked: '2026-12-08',
   },
   {
     name: 'superfast',
@@ -813,6 +817,7 @@ const SITES = [
     register: '官方 QQ 群 1107936273',
     note: '这两天有抽奖，还有哈基米限免分组',
     status: 'ok',
+    checked: '2026-12-09',
   },
   {
     name: 'Liminality',
@@ -822,6 +827,7 @@ const SITES = [
     models: '哈基米 3 系列（包括 3.8）都是 2 额度一次',
     quota: '注册送 50 额度（0.25）；签到最高可得 100 额度',
     status: 'ok',
+    checked: '2026-12-09',
   },
   {
     name: '梦语',
@@ -830,11 +836,33 @@ const SITES = [
     link: 'https://yumetalk.cloud/sign-up?aff=u98B',
     quota: '注册送 1，有签到',
     status: 'ok',
+    checked: '2026-12-09',
+  },
+  {
+    name: '幸运熊',
+    category: 'checkin',
+    condition: '',
+    link: 'https://lucky-bear.asia/sign-up?aff=kz58',
+    quota: '走邀请链接试吃 2，有签到',
+    register: '网站崩了需要重新注册；额度在群里补，群号 1045541629',
+    warn: '站点崩过需重新注册，额度找群 1045541629 补',
+    status: 'ok',
   },
 
   /* ==================== 无签到站 ==================== */
   {
-    name: '小力孩',                    // TODO：分类待确认
+    name: '芙卡卡',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://api.fuka.win/sign-up?aff=9Vlt',
+    scope: '适合 airp',
+    models: '龙舌兰和百香果系列模型等，龙舌兰的 gemini3.1 好吃',
+    quota: '无签到，仅有试吃（100 或 150 点，具体额度待确认）',
+    note: '个人比较喜欢吃龙舌兰和百香果系列模型，特别是龙舌兰的 gemini3.1 好吃',
+    status: 'ok',
+  },
+  {
+    name: '小力孩',
     category: 'nocheckin',
     condition: '',
     link: 'https://ygxnhzy.cn/register?invite_code=NB9EX3XQ',
@@ -864,20 +892,9 @@ const SITES = [
     models: '薄甲 3.8 免费',
     quota: '注册送 0.5，无签到',
     note: '很好吃，没注册的可以先注册着',
-    warn: '11 月 26 日中午 12:00 停止注册',
-    status: 'ok',
-    statusText: '11-26 12:00 停止注册',
-  },
-
-  {
-    name: '幸运熊',
-    category: 'checkin',
-    condition: '',
-    link: 'https://lucky-bear.asia/sign-up?aff=kz58',
-    quota: '走邀请链接试吃 2，有签到',
-    register: '网站崩了需要重新注册；额度在群里补，群号 1045541629',
-    warn: '站点崩过需重新注册，额度找群 1045541629 补',
-    status: 'ok',
+    warn: '11 月 26 日中午 12:00 已停止注册',
+    status: 'closed',
+    statusText: '已停止注册',
   },
 
   {
@@ -925,9 +942,9 @@ const SITES = [
     condition: '',
     link: 'https://api2.yutou.fun/sign-up?aff=1cSH',
     quota: '注册送 150 站内额度（1 比 100），无签到',
-    note: '限时开放注册：11 月 30 日 17:00 ～ 12 月 2 日 23:59\n参考：gemini-4h / 3.8flash 一次 4，小克 35 一次',
-    status: 'ok',
-    statusText: '限时开注 11-30 17:00 ~ 12-02 23:59',
+    note: '限时开放注册：11 月 30 日 17:00 ～ 12 月 2 日 23:59（已结束）\n参考：gemini-4h / 3.8flash 一次 4，小克 35 一次',
+    status: 'closed',
+    statusText: '限时开注已结束',
   },
 
   {
@@ -1019,8 +1036,9 @@ const SITES = [
     quota: '注册送 100；邀请 1 个好友自动到账 10 余额',
     register: '官方 QQ 群 746665061',
     note: '只有国模，额度可以囤着慢慢用',
-    warn: '注册送 100 的活动倒计时 3 天后取消，想囤的趁早',
+    warn: '注册送 100 是限时活动，现已到期，实际赠送额度以站内为准',
     status: 'ok',
+    checked: '2026-12-02',
   },
 
   {
@@ -1030,6 +1048,7 @@ const SITES = [
     link: 'https://api.ekanw.com/sign-up?aff=zGW4',
     quota: '试吃 1，无签到',
     status: 'ok',
+    checked: '2026-12-02',
   },
 
   {
@@ -1039,6 +1058,7 @@ const SITES = [
     link: 'https://api.sixai.cc/sign-up?aff=5EWb',
     quota: '注册送 0.5，无签到',
     status: 'ok',
+    checked: '2026-12-09',
   },
 
   {
@@ -1048,6 +1068,7 @@ const SITES = [
     link: 'https://lazyfish.vip/sign-up?aff=BI26',
     quota: '注册送 1，无签到',
     status: 'ok',
+    checked: '2026-12-09',
   },
 
   {
@@ -1057,6 +1078,7 @@ const SITES = [
     link: 'https://www.daibird.com/register/6360B090',
     quota: '注册送无门槛 1r 优惠券\n走邀请链接注册再送一张满 10-2 的券\n无签到',
     status: 'ok',
+    checked: '2026-12-09',
   },
 
   {
@@ -1069,6 +1091,7 @@ const SITES = [
     quota: '注册送 10，能生图 5000 次，无签到',
     note: '专门用来生图，不跑聊天',
     status: 'ok',
+    checked: '2026-12-04',
   },
 
   /* ==================== Coding 站 ==================== */
@@ -1108,4 +1131,17 @@ const SITES = [
     note: '用量受全站和 3h 窗口限制',
     status: 'ok',
   },
+];
+
+/* =========================================================
+ * 已移除的站子（跑路 / 长期失效 / 不再收录）
+ * ---------------------------------------------------------
+ * 只做记录用，页面上显示在「已移除」折叠区，不参与搜索和分类。
+ * 字段：name 名字 / date 移除日期 / reason 原因
+ * ========================================================= */
+const REMOVED_SITES = [
+  { name: '炉边酒馆', date: '2026-11-26', reason: '群已解散，疑似跑路' },
+  { name: 'zooAPI', date: '2026-11-25', reason: '已从合集删除，不再收录' },
+  { name: 'midalo', date: '2026-11', reason: '站点已失效' },
+  { name: '若恒', date: '2026-12-02', reason: '取消推荐，从合集移除' },
 ];
