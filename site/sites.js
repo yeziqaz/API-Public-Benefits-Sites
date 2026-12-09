@@ -1034,6 +1034,15 @@ const SITES = [
   },
 
   {
+    name: '呆呆鸟',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://www.daibird.com/register/6360B090',
+    quota: '注册送无门槛 1r 优惠券\n走邀请链接注册再送一张满 10-2 的券\n无签到',
+    status: 'ok',
+  },
+
+  {
     name: '生图小站',
     category: 'nocheckin',
     condition: '',
