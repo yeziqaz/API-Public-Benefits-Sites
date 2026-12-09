@@ -21,7 +21,7 @@ const ANNOUNCEMENTS = [
   {
     id: '20261209_01',
     date: '2026-12-09',
-    title: '新增签到站 superfast / Liminality；新增无签到站 six',
+    title: '新增签到站 superfast / Liminality；新增无签到站 six / 呆呆鸟',
     content: '<strong>✅ 新增签到站：superfast（有条件签到）</strong><br>' +
       '注册送 1；<strong>累计实付充值满 ¥100 才能解锁签到</strong>，签到每日可领 <strong>$0.05 ～ $0.30</strong> 站内 API 额度。<br>' +
       '这两天有<strong>抽奖</strong>，另外还有<strong>哈基米限免分组</strong>。<br>' +
@@ -32,7 +32,10 @@ const ANNOUNCEMENTS = [
       '<a href="https://beizhi.dedyn.io/sign-up?aff=qqVy" target="_blank" rel="noopener">https://beizhi.dedyn.io/sign-up?aff=qqVy</a><br><br>' +
       '<strong>✅ 新增无签到站：six</strong><br>' +
       '注册送 0.5，无签到。<br>' +
-      '<a href="https://api.sixai.cc/sign-up?aff=5EWb" target="_blank" rel="noopener">https://api.sixai.cc/sign-up?aff=5EWb</a>',
+      '<a href="https://api.sixai.cc/sign-up?aff=5EWb" target="_blank" rel="noopener">https://api.sixai.cc/sign-up?aff=5EWb</a><br><br>' +
+      '<strong>✅ 新增无签到站：呆呆鸟</strong><br>' +
+      '注册送无门槛 <strong>1r</strong> 优惠券，走邀请链接注册再送一张<strong>满 10-2</strong> 的券；无签到。<br>' +
+      '<a href="https://www.daibird.com/register/6360B090" target="_blank" rel="noopener">https://www.daibird.com/register/6360B090</a>',
     type: 'newsite',
   },
   {
