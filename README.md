@@ -11,9 +11,9 @@
 
 ## 📊 当前收录
 
-- 数据更新：**未标注**
+- 数据更新：**2026-12-09**
 - 收录站点：**107** 个
-- 状态分布：✅ 可用 98　/　🔒 暂停注册 9
+- 状态分布：✅ 可用 96　/　🔒 暂停注册 11
 
 > 状态说明：✅ 可用　⚠️ 不稳定 / 需排队 / 需错峰　🔒 暂停注册　❌ 已失效
 
@@ -29,7 +29,7 @@
 | --- | --- | --- | :---: | --- |
 | [ArityFlow](https://www.arityflow.top/) | — | — | ✅ 可用 | — |
 | [27API](https://27api.com/register?aff=NVS4HLJ3S837) | 微信小程序看广告得额度，每条广告 10，每天能看 15 次 | 公益站 | ✅ 可用 | — |
-| [hiyo](https://free.hiyo.top/register?aff=YFZEEMXJNKR6) | 注册送 5，签到 3 | 只有 GPT 模型；免费代码站，无充值入口 | ✅ 可用 | — |
+| [hiyo](https://free.hiyo.top/register?aff=YFZEEMXJNKR6) | 注册送 5，签到 3 | 只有 GPT 模型；免费代码站，无充值入口 | ✅ 可用 | 2026-12-01 |
 | 77625路由 | 签到固定 20000 积分 | 公益站 | 🔒 暂停注册 · 未开注册 | — |
 
 ## 签到站（77）
@@ -44,8 +44,8 @@
 | [幕间公益站](https://mujian.online/register?aff=000345) | 注册礼 40 幕票，长期有效；邀请人 +40 幕票，好友额外 +60 幕票，邀请奖励长期有效 | 给你留一張幕间的入场券。角色卡仍留在你自己的客户端。和未完、漫聊是一家的，都适用于人机恋 airp | ✅ 可用 | — |
 | [漫聊公益站](https://manliao.cyou/register?aff=000204) | 注册礼 60 聊豆，长期有效；邀请人 +120 聊豆，好友额外 +120 聊豆，邀请奖励长期有效 | 和未完、漫聊是一家的，都适用于人机恋 airp | ✅ 可用 | — |
 | [聚梦](https://api.jumengai.net/sign-up?aff=CavN) | — | Gemini 好吃 | ✅ 可用 | — |
-| [聚萌岛](https://jumengai.de5.net/sign-up?aff=BWOJ) | 注册送 1，签到 0.1 左右 | 和聚梦是同一家的站子 | ✅ 可用 | — |
-| [nodex](https://nodexapi.it.com/sign-up?aff=H5nt) | 签到可得 0.1；活动 11 月 18 号～20 号晚 8 点～11 点：太子全系列 + 3.8flash 0.02 一次调用 | 小克好吃。站子数据丢失，都得重新注册；站长很负责，之前签到的额度也给补了，后续稳定下来会开活动 | 🔒 暂停注册 | — |
+| [聚萌岛](https://jumengai.de5.net/sign-up?aff=BWOJ) | 注册送 1，签到 0.1 左右 | 和聚梦是同一家的站子 | ✅ 可用 | 2026-12-02 |
+| [nodex](https://nodexapi.it.com/sign-up?aff=H5nt) | 签到可得 0.1 | 小克好吃。站子数据丢失，都得重新注册；站长很负责，之前签到的额度也给补了，后续稳定下来会开活动 | 🔒 暂停注册 | — |
 | [宅恋](https://az.zlapi.vip/register?aff=sPMr) | 按昨日调用次数 ≥ 10 次：奖励 ¥0.004 - ¥0.01；按昨日消耗额度 ≥ ¥1：奖励 ¥0.05 - ¥0.16；≥ ¥5：奖励 ¥0.16 - ¥0.6；≥ ¥10：奖励 ¥0.6 - ¥1.8；两套规则只选择一套奖励 | 有固定的 Gemini 公益分组，下午 1:30～3:30 可用（公益分组限制速率一分钟两次），公益分组请求也算调用次数。也有几率上小克或者其他模型进免费分组，站长比较负责 | ✅ 可用 | — |
 | [ovo](https://hk.ovoapi.cn/sign-up?aff=sLNU) | 按前一天实际消费，普通用户返 5%，VIP 返 10% | 站子特色风味模型，活动较多 | ✅ 可用 | — |
 | [laneai](https://laneai.dev/i/009098e2) | 签到固定给 0.1 | 原 421 站子 | ✅ 可用 | — |
@@ -63,7 +63,7 @@
 | [sunapi](https://sunapi.5201201314.top/sign-up?aff=D7Kx) | — | 常驻模型有 DeepSeek4.1flash、gemini3.5/3.6flash、gpt5.6/image1.5、glm4.5/4.6/4.7flash、Grok4.7 等；基本上可以当做公益站使用，但可用性不高。站长偶尔会打猎一些模型回来 | 🔒 暂停注册 | — |
 | [Factorypub](https://factory.pub/sign-up?aff=7jcG) | 每日签到 | Claude / DeepSeek / Grok / GLM / GPT 等 | ✅ 可用 | — |
 | [BER分公益站](https://ai.berf1.cn/sign-up?aff=twS6) | 使用邀请链接注册送 50 额度 | DeepSeek / gpt / Grok；模型比较少，且总体只有 DeepSeekv4flash 可用性比较高，其他模型要看情况 | ✅ 可用 | — |
-| [可萌中转站](https://api456.me/sign-up?aff=vGZo) | 限时到 11 月 9 号；邀请链接进可得 15 币 | DeepSeek / claude / gpt / gemini / glm 等；有版本的神：DeepSeekv3.2 / gemini2.5pro / gemini3.1pro / claudeOpus4.6 / glm5.2，但缺点就是没有新模型 | ✅ 可用 | — |
+| [可萌中转站](https://api456.me/sign-up?aff=vGZo) | 邀请链接进可得 15 币（限时活动，以站内为准） | DeepSeek / claude / gpt / gemini / glm 等；有版本的神：DeepSeekv3.2 / gemini2.5pro / gemini3.1pro / claudeOpus4.6 / glm5.2，但缺点就是没有新模型 | ✅ 可用 | — |
 | [星期五](https://cn.fri5.top/sign-up?aff=ho2r) | 签到 $0.01 ～ $0.1，签到额度有效期 24h，否则失效；周五充值八折，充 5r 解锁 VIP，可累计签到额度 | 模型比较多；站点换网址为 https://cn.fri5.top，邀请链接进 2.5r 试吃（参考：gemini0.02/次） | 🔒 暂停注册 | — |
 | [梧桐小院](https://api2.wtxiaoyuan.top/register?aff=yuYA) | 每日签到，签到额度可以囤起来；进群可领试吃 1.5（群号见公告） | 现在有免费的鸡蛋 3.8 可以吃；新签到站 | ✅ 可用 | — |
 | [stoneAPI](https://stoneapi.cn/sign-up?aff=OI62) | 签到一次给 0.1～0.3（参考：哈基米 3.8flash 0.01、太子 0.08、小克 0.08） | 新签到站 | ✅ 可用 | — |
@@ -91,7 +91,7 @@
 | [waner～（爱玩）](https://api.aiwanai.cc/sign-up?aff=tnZg) | 注册 2，有签到（实测签到 0.9）；签到额度只能用 free 分组 | free 分组里有哈基米 3.8flash/4n 和 4h | ✅ 可用 | — |
 | [萨摩耶](https://samoyeye.com/sign-up?aff=YNqN) | 走邀请进群绑定领试吃 1；签到改为站内签到，额度递增（今天 0.02，明天 0.04，依次递增） | 4a / 3.8 / 4n / 4h；活动期间价格：4a 0.06，3.8 0.008，4n 0.06，4h 0.04 | ✅ 可用 | — |
 | [小雨](https://mixed.strai.life/sign-up?aff=Cfsi) | 注册送 1，有签到；昨日用满 0.5 今日可签到 | 小克 0.2、3.8flash 0.012、4 是 0.11 | ✅ 可用 | — |
-| [初雪](https://thefirstsnow.net/sign-up?aff=i0Y7) | 注册送 2.5，有签到（刚签到是 0.49）；开业福利：4a / 3.8flash 0.08 | 站点换域名了，现在是 https://thefirstsnow.net | ✅ 可用 | — |
+| [初雪](https://thefirstsnow.net/sign-up?aff=i0Y7) | 注册送 2.5，有签到（刚签到是 0.49）；开业福利：4a / 3.8flash 0.08 | 站点换域名了，现在是 https://thefirstsnow.net | ✅ 可用 | 2026-12-01 |
 | [双子星](https://www.onemodel8.com/register?invite=53441909) | 注册送 30 额度 + 50 次模型使用（50 次 7 天内有效）；每天登录送 5 次次数；参考价格：3.8 是 0.02、太子是 0.4 | 只有哈基米（比例 1:10）；有抗截断模型；新站子，次数制和额度制并行，抗截断模型是特色 | 🔒 暂停注册 | — |
 | [玖时](https://api.jiushi.xin/register?aff=wjtg) | 注册送 1；累计充值 2 可开签到；参考价格：4h 0.04、k克 0.195、3.8flash 0.038 | — | ✅ 可用 | — |
 | [卡扣](https://kakouai.com/register?aff=HGCT5SXZS2J6) | 注册赠送 0.36 元；登录后使用 1 次 AI 服务（例如连接 Codex 后调用一次）可获得 5 元额度；签到：网页签到 0.15，客户端签到 0.3 | — | ✅ 可用 | — |
@@ -102,18 +102,18 @@
 | [cccccc](https://cf.dzhsmartai.com/register?aff=Y58BK4G7AT6C) | 每日签到 0.1～0.2；连续签到 7 天奖励 $1，连续 30 天奖励 $5 | 群内福利好，群主经常抽奖 | ✅ 可用 | — |
 | [奇异果](https://www.qiyiguo.uk/sign-up?aff=qm6V) | 进群领试吃 4；昨日调用次数 ≥ 10 即可签到 | — | ✅ 可用 | — |
 | [RunToken（焕新版）](https://www.runtoken.ai/sign-up?aff=1GZZ) | 注册送 0.5；签到 2～20（额度 1 比 1） | 签到给得比较多，2～20 区间 | ✅ 可用 | — |
-| [爱站](https://loveapi.fun/register?aff=3365B33PGZ3C) | 进群送 1，签到 0.01～0.2 | 今晚要上 0.008 的 3.8f、0.03 的 4a | ✅ 可用 | — |
-| [回声](https://echoapi.net/sign-up?aff=ahH3) | 走邀请链接注册并调用送 15；加群再送 5；签到 0.1 以上 | 站内还有抽奖，福利挺多 | ✅ 可用 | — |
-| [伴伴](https://api.banban.help/sign-up?aff=KN5S) | 注册送 0.2，有签到 | — | ✅ 可用 | — |
-| [kevo](https://ai.xiaowumin.top/sign-up?aff=uGc9) | 注册送 1；签到 0.1～2 | 之前是无签到站，现在开签到了 | ✅ 可用 | — |
-| [酒栈](https://api.jiuzhan.top/sign-up?aff=DVZg) | 注册试吃 2；当日调用满 10 次可签到 | — | ✅ 可用 | — |
-| [bunana（不拿拿）](https://bananacode.online/sign-up?aff=7D2A) | 试吃 1.5；签到 0.01～0.5 | — | ✅ 可用 | — |
-| [悦阁](https://cn.yuego.top/sign-up?aff=bSdL) | 试吃 1，有签到 | 有 0.025 左右的 3.8、0.08 的 4a；有抗截断模型 | ✅ 可用 | — |
-| [路明非](https://lumingfei.cc/sign-up?aff=l0rV) | 试吃 10 额度（比例 1:10）；签到 5 额度 | 现在有 0.2 额度的 3.8、0.3 额度的 4h，后面会上太子等 | ✅ 可用 | — |
-| [不是药神](https://notyaoshen.com/register?aff=ALH2EQ6MKR9Q) | 试吃 2，进群再加 10；签到每日递增：第一天 0.1、第二天 0.2、第三天 0.3，依次累加 | — | ✅ 可用 | — |
-| [superfast](https://api.sfapi.de/register?aff=KURF2VEULGAP) | 注册送 1；每日签到领取 $0.05 ～ $0.30 站内 API 额度 | 这两天有抽奖，还有哈基米限免分组 | ✅ 可用 | — |
-| [Liminality](https://beizhi.dedyn.io/sign-up?aff=qqVy) | 注册送 50 额度（0.25）；签到最高可得 100 额度 | 哈基米 3 系列（包括 3.8）都是 2 额度一次 | ✅ 可用 | — |
-| [梦语](https://yumetalk.cloud/sign-up?aff=u98B) | 注册送 1，有签到 | — | ✅ 可用 | — |
+| [爱站](https://loveapi.fun/register?aff=3365B33PGZ3C) | 进群送 1，签到 0.01～0.2 | 今晚要上 0.008 的 3.8f、0.03 的 4a | ✅ 可用 | 2026-12-01 |
+| [回声](https://echoapi.net/sign-up?aff=ahH3) | 走邀请链接注册并调用送 15；加群再送 5；签到 0.1 以上 | 站内还有抽奖，福利挺多 | ✅ 可用 | 2026-12-04 |
+| [伴伴](https://api.banban.help/sign-up?aff=KN5S) | 注册送 0.2，有签到 | — | ✅ 可用 | 2026-12-05 |
+| [kevo](https://ai.xiaowumin.top/sign-up?aff=uGc9) | 注册送 1；签到 0.1～2 | 之前是无签到站，现在开签到了 | ✅ 可用 | 2026-12-05 |
+| [酒栈](https://api.jiuzhan.top/sign-up?aff=DVZg) | 注册试吃 2；当日调用满 10 次可签到 | — | ✅ 可用 | 2026-12-05 |
+| [bunana（不拿拿）](https://bananacode.online/sign-up?aff=7D2A) | 试吃 1.5；签到 0.01～0.5 | — | ✅ 可用 | 2026-12-07 |
+| [悦阁](https://cn.yuego.top/sign-up?aff=bSdL) | 试吃 1，有签到 | 有 0.025 左右的 3.8、0.08 的 4a；有抗截断模型 | ✅ 可用 | 2026-12-07 |
+| [路明非](https://lumingfei.cc/sign-up?aff=l0rV) | 试吃 10 额度（比例 1:10）；签到 5 额度 | 现在有 0.2 额度的 3.8、0.3 额度的 4h，后面会上太子等 | ✅ 可用 | 2026-12-08 |
+| [不是药神](https://notyaoshen.com/register?aff=ALH2EQ6MKR9Q) | 试吃 2，进群再加 10；签到每日递增：第一天 0.1、第二天 0.2、第三天 0.3，依次累加 | — | ✅ 可用 | 2026-12-08 |
+| [superfast](https://api.sfapi.de/register?aff=KURF2VEULGAP) | 注册送 1；每日签到领取 $0.05 ～ $0.30 站内 API 额度 | 这两天有抽奖，还有哈基米限免分组 | ✅ 可用 | 2026-12-09 |
+| [Liminality](https://beizhi.dedyn.io/sign-up?aff=qqVy) | 注册送 50 额度（0.25）；签到最高可得 100 额度 | 哈基米 3 系列（包括 3.8）都是 2 额度一次 | ✅ 可用 | 2026-12-09 |
+| [梦语](https://yumetalk.cloud/sign-up?aff=u98B) | 注册送 1，有签到 | — | ✅ 可用 | 2026-12-09 |
 | [幸运熊](https://lucky-bear.asia/sign-up?aff=kz58) | 走邀请链接试吃 2，有签到 | — | ✅ 可用 | — |
 
 ## 无签到站（23）
@@ -125,12 +125,12 @@
 | [芙卡卡](https://api.fuka.win/sign-up?aff=9Vlt) | 无签到，仅有试吃（100 或 150 点，具体额度待确认） | 龙舌兰和百香果系列模型等，龙舌兰的 gemini3.1 好吃；个人比较喜欢吃龙舌兰和百香果系列模型，特别是龙舌兰的 gemini3.1 好吃 | ✅ 可用 | — |
 | [小力孩](https://ygxnhzy.cn/register?invite_code=NB9EX3XQ) | 个人每日 500 万 Token + 每日共享池 1000 万 Token，每日可重置 3 次 | 模型类型比较全，涵盖生图、生视频类；DeepSeek V4.1 flash 免费开放，无需积分调用；很推荐；有代码模型也有文游专用模型 | ✅ 可用 | — |
 | [布丁熊](https://ai.hyperx.one/sign-up?aff=Fnzy) | 不可签到，注册送 0.5 币 | 模型虽然比较少，但是全，DeepSeek / claude / gpt / gemini / glm 等，有太子可吃；参考：gemini0.03/次 | ✅ 可用 | — |
-| [AnAn](https://api.waianan.com/sign-up?aff=4I00) | 注册送 0.5，无签到 | 薄甲 3.8 免费；很好吃，没注册的可以先注册着 | ✅ 可用 · 11-26 12:00 停止注册 | — |
+| [AnAn](https://api.waianan.com/sign-up?aff=4I00) | 注册送 0.5，无签到 | 薄甲 3.8 免费；很好吃，没注册的可以先注册着 | 🔒 暂停注册 · 已停止注册 | — |
 | [sta1n](https://cdn.sta1n.cn/sign-up?aff=Dwor) | 试吃 30 币 | 瓜比较多 | ✅ 可用 | — |
 | [卡皮巴拉](https://kapibala.asia/sign-up?aff=uBiO) | 注册送 2，已取消签到 | — | ✅ 可用 | — |
 | [长春叙](https://changchunxu.si/sign-up?aff=nS1O) | 注册送 4.5 额度，已取消签到 | Gemini / Claude / DeepSeek / Kimi 等 | ✅ 可用 | — |
 | [EazyData](https://eazydata.org/sign-up?aff=u9aA) | 注册送 100 额度（10 主钱包 + 90 副）；无签到，但有每日抽奖 | — | ✅ 可用 | — |
-| [芋头饭](https://api2.yutou.fun/sign-up?aff=1cSH) | 注册送 150 站内额度（1 比 100），无签到 | 限时开放注册：11 月 30 日 17:00 ～ 12 月 2 日 23:59；参考：gemini-4h / 3.8flash 一次 4，小克 35 一次 | ✅ 可用 · 限时开注 11-30 17:00 ~ 12-02 23:59 | — |
+| [芋头饭](https://api2.yutou.fun/sign-up?aff=1cSH) | 注册送 150 站内额度（1 比 100），无签到 | 限时开放注册：11 月 30 日 17:00 ～ 12 月 2 日 23:59（已结束）；参考：gemini-4h / 3.8flash 一次 4，小克 35 一次 | 🔒 暂停注册 · 限时开注已结束 | — |
 | [角色ai](https://27api.com/register?aff=NVS4HLJ3S837) | 注册进群送 3.5r（群号 1136548320） | 有一分克和一分哈基米可以爽吃，站内有多角色卡以及角色 agent | ✅ 可用 | — |
 | [castorice](https://castorice.shop/sign-up?aff=e31g) | 无签到，也无试吃 | — | ✅ 可用 | — |
 | [一枝春](https://yizhichun.online/register?aff=WYATWF3CN364) | 无签到，绑定送 2 额度 | — | ✅ 可用 | — |
@@ -139,12 +139,12 @@
 | [51](https://51ai.io/register?aff=RKY89T7HJPSF) | 注册送 3，无签到 | 新站子，提供详细教学和帮助 | ✅ 可用 | — |
 | [A6Api](https://a6api.ai/?auth=register&aff=dRIQ) | 注册送 0.1 额度，无签到；参考价格：3.8flash 0.02、4h 0.09、小克最低 0.0015 | 模型非常多（3000+ 个），渠道多 | ✅ 可用 | — |
 | [moyuu](https://moyuu.cc/sign-up?aff=O9hG) | 注册送 0.36，无签到 | — | ✅ 可用 | — |
-| [雍和](https://a.12300.top/register?aff=W63JW874ZZQD) | 注册送 100；邀请 1 个好友自动到账 10 余额 | 只有国模：GLM / DeepSeek / Kimi；只有国模，额度可以囤着慢慢用 | ✅ 可用 | — |
-| [ekan8](https://api.ekanw.com/sign-up?aff=zGW4) | 试吃 1，无签到 | — | ✅ 可用 | — |
-| [six](https://api.sixai.cc/sign-up?aff=5EWb) | 注册送 0.5，无签到 | — | ✅ 可用 | — |
-| [懒鱼](https://lazyfish.vip/sign-up?aff=BI26) | 注册送 1，无签到 | — | ✅ 可用 | — |
-| [呆呆鸟](https://www.daibird.com/register/6360B090) | 注册送无门槛 1r 优惠券；走邀请链接注册再送一张满 10-2 的券；无签到 | — | ✅ 可用 | — |
-| [生图小站](https://llm.lyzm.xyz/sign-up?aff=ravH) | 注册送 10，能生图 5000 次，无签到 | 只有生图；专门用来生图，不跑聊天 | ✅ 可用 | — |
+| [雍和](https://a.12300.top/register?aff=W63JW874ZZQD) | 注册送 100；邀请 1 个好友自动到账 10 余额 | 只有国模：GLM / DeepSeek / Kimi；只有国模，额度可以囤着慢慢用 | ✅ 可用 | 2026-12-02 |
+| [ekan8](https://api.ekanw.com/sign-up?aff=zGW4) | 试吃 1，无签到 | — | ✅ 可用 | 2026-12-02 |
+| [six](https://api.sixai.cc/sign-up?aff=5EWb) | 注册送 0.5，无签到 | — | ✅ 可用 | 2026-12-09 |
+| [懒鱼](https://lazyfish.vip/sign-up?aff=BI26) | 注册送 1，无签到 | — | ✅ 可用 | 2026-12-09 |
+| [呆呆鸟](https://www.daibird.com/register/6360B090) | 注册送无门槛 1r 优惠券；走邀请链接注册再送一张满 10-2 的券；无签到 | — | ✅ 可用 | 2026-12-09 |
+| [生图小站](https://llm.lyzm.xyz/sign-up?aff=ravH) | 注册送 10，能生图 5000 次，无签到 | 只有生图；专门用来生图，不跑聊天 | ✅ 可用 | 2026-12-04 |
 
 ## Coding 站（3）
 
@@ -155,6 +155,19 @@
 | [Axis ai](https://ai.onyxaxis.org/register?invite=8KQ5C724) | — | 一般会有 claude / gpt / DeepSeek / gemini 等，但是并不一定，会波动；使用时要关注模型可用性；响应较慢，适用于夜猫子作息颠倒的人 | ✅ 可用 | — |
 | [AnyRouter](https://anyrouter.top/register?aff=j0lk) | 注册 150+，每日签到 25 | Claude 系列、GPT 系列；纯公益,真的很推荐 | ✅ 可用 | — |
 | [ShareChat](https://new.sharedchat.cc/list/#/register?i=TgQc3) | 签到额度当日有效，每 3h 轮换恢复 | GPT-5.6 sol；用量受全站和 3h 窗口限制 | ✅ 可用 | — |
+
+---
+
+## 🗑️ 已移除
+
+这些站点已跑路或长期失效，只做记录，不再推荐。
+
+| 站点 | 移除时间 | 原因 |
+| --- | --- | --- |
+| 炉边酒馆 | 2026-11-26 | 群已解散，疑似跑路 |
+| zooAPI | 2026-11-25 | 已从合集删除，不再收录 |
+| midalo | 2026-11 | 站点已失效 |
+| 若恒 | 2026-12-02 | 取消推荐，从合集移除 |
 
 ---
 
