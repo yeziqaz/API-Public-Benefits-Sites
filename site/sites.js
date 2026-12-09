@@ -823,6 +823,14 @@ const SITES = [
     quota: '注册送 50 额度（0.25）；签到最高可得 100 额度',
     status: 'ok',
   },
+  {
+    name: '梦语',
+    category: 'checkin',
+    condition: '',
+    link: 'https://yumetalk.cloud/sign-up?aff=u98B',
+    quota: '注册送 1，有签到',
+    status: 'ok',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
