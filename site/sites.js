@@ -1042,6 +1042,15 @@ const SITES = [
   },
 
   {
+    name: '懒鱼',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://lazyfish.vip/sign-up?aff=BI26',
+    quota: '注册送 1，无签到',
+    status: 'ok',
+  },
+
+  {
     name: '呆呆鸟',
     category: 'nocheckin',
     condition: '',
