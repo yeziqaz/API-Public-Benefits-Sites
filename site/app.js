@@ -127,6 +127,16 @@
   const catName = (id) => (CATEGORIES.find((c) => c.id === id) || {}).name || '';
   const statusLabel = (st) => (STATUS[st] || STATUS.ok)[1];
 
+  // 状态徽章文字：statusText 和状态本身重复时不再拼一次（避免「暂停注册 · 暂停注册」）
+  const badgeText = (s) => {
+    const base = statusLabel(s.status);
+    const extra = String(s.statusText || '').trim();
+    if (!extra) return esc(base);
+    const bare = base.replace(/^[^\s]+\s/, '');
+    if (extra === bare || bare.includes(extra)) return esc(base);
+    return esc(base) + ' · ' + esc(extra);
+  };
+
   /* 搜索：把站子的所有文字字段拼起来做关键词匹配（空格分隔多个关键词，需全部命中）
      分类名和状态也一起匹配，所以搜「签到站」「暂停注册」也能命中 */
   const searchText = (s) => [
@@ -200,7 +210,7 @@
       <article class="site" id="${siteId(i)}">
         <div class="site-top">
           <h4>${esc(s.name)}</h4>
-          <span class="badge ${st[0]}">${st[1]}${s.statusText ? ' · ' + esc(s.statusText) : ''}</span>
+          <span class="badge ${st[0]}">${badgeText(s)}</span>
         </div>
         ${s.condition ? `<div><span class="cond-tag">有条件签到：${esc(s.condition)}</span></div>` : ''}
         <dl class="info">
