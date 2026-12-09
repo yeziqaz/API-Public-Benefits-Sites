@@ -19,6 +19,23 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261209_01',
+    date: '2026-12-09',
+    title: '新增签到站 superfast / Liminality；新增无签到站 six',
+    content: '<strong>✅ 新增签到站：superfast（有条件签到）</strong><br>' +
+      '注册送 1；<strong>累计实付充值满 ¥100 才能解锁签到</strong>，签到每日可领 <strong>$0.05 ～ $0.30</strong> 站内 API 额度。<br>' +
+      '这两天有<strong>抽奖</strong>，另外还有<strong>哈基米限免分组</strong>。<br>' +
+      '官方 QQ 群：<code>1107936273</code><br>' +
+      '<a href="https://api.sfapi.de/register?aff=KURF2VEULGAP" target="_blank" rel="noopener">https://api.sfapi.de/register?aff=KURF2VEULGAP</a><br><br>' +
+      '<strong>✅ 新增签到站：Liminality</strong><br>' +
+      '注册送 50 额度（0.25），签到最高可得 <strong>100 额度</strong>；哈基米 3 系列（包括 3.8）都是 <strong>2 额度一次</strong>。<br>' +
+      '<a href="https://beizhi.dedyn.io/sign-up?aff=qqVy" target="_blank" rel="noopener">https://beizhi.dedyn.io/sign-up?aff=qqVy</a><br><br>' +
+      '<strong>✅ 新增无签到站：six</strong><br>' +
+      '注册送 0.5，无签到。<br>' +
+      '<a href="https://api.sixai.cc/sign-up?aff=5EWb" target="_blank" rel="noopener">https://api.sixai.cc/sign-up?aff=5EWb</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261208_01',
     date: '2026-12-08',
     title: '新增签到站：路明非、不是药神',
