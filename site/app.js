@@ -124,13 +124,28 @@
    * ========================================================= */
   const siteId = (i) => 'site-' + i;
 
-  /* 搜索：把站子的所有文字字段拼起来做关键词匹配（空格分隔多个关键词，需全部命中） */
+  const catName = (id) => (CATEGORIES.find((c) => c.id === id) || {}).name || '';
+  const statusLabel = (st) => (STATUS[st] || STATUS.ok)[1];
+
+  /* 搜索：把站子的所有文字字段拼起来做关键词匹配（空格分隔多个关键词，需全部命中）
+     分类名和状态也一起匹配，所以搜「签到站」「暂停注册」也能命中 */
   const searchText = (s) => [
     s.name, s.scope, s.models, s.quota, s.register,
     s.note, s.warn, s.condition, s.statusText, s.inviteCode,
+    catName(s.category), statusLabel(s.status), s.checked,
   ].filter(Boolean).join(' ').toLowerCase();
 
+  /* 状态筛选：all 全部 / ok 只看可用 / closed 只看暂停注册 */
+  let statusFilter = 'all';
+  const passFilter = (s) => {
+    if (statusFilter === 'ok') return s.status === 'ok' || s.status === 'unstable';
+    if (statusFilter === 'closed') return s.status === 'closed';
+    if (statusFilter === 'dead') return s.status === 'dead';
+    return true;
+  };
+
   const matchSite = (s, words) => {
+    if (!passFilter(s)) return false;
     if (!words.length) return true;
     const hay = searchText(s);
     return words.every((w) => hay.includes(w));
@@ -140,7 +155,7 @@
     const html = CATEGORIES.map((cat) => {
       const items = SITES.map((s, i) => ({ s, i }))
         .filter((x) => x.s.category === cat.id && matchSite(x.s, words));
-      if (words.length && !items.length) return '';
+      if ((words.length || statusFilter !== 'all') && !items.length) return '';
       const names = items.length
         ? items.map(({ s, i }) =>
             `<a href="#${siteId(i)}" data-jump="${siteId(i)}">${esc(s.name)}</a>` +
@@ -149,7 +164,10 @@
         : '<span class="empty">暂无</span>';
       return `<div class="sum-row"><span class="sum-cat">${esc(cat.name)}：</span>${names}</div>`;
     }).join('');
-    $('#summary').innerHTML = html || '<div class="sum-row"><span class="empty">没有找到匹配的站子</span></div>';
+    const stamp = typeof DATA_UPDATED === 'string' && DATA_UPDATED
+      ? `<div class="sum-meta">数据更新：${esc(DATA_UPDATED)}　共 ${SITES.length} 个站子</div>`
+      : '';
+    $('#summary').innerHTML = (html || '<div class="sum-row"><span class="empty">没有找到匹配的站子</span></div>') + stamp;
   }
 
   function field(label, value, cls) {
@@ -190,7 +208,7 @@
     const blocks = CATEGORIES.map((cat) => {
       const items = SITES.map((s, i) => ({ s, i }))
         .filter((x) => x.s.category === cat.id && matchSite(x.s, words));
-      if (words.length && !items.length) return '';
+      if ((words.length || statusFilter !== 'all') && !items.length) return '';
       const cards = items.map(({ s, i }) => siteCard(s, i)).join('');
       const content = cards ? `<div class="grid">${cards}</div>` : '<p class="empty">暂无</p>';
       return `
@@ -199,7 +217,7 @@
           <div class="cat-content">${content}</div>
         </div>`;
     }).join('');
-    $('#categories').innerHTML = blocks || '<p class="empty">没有找到匹配的站子，换个关键词试试</p>';
+    $('#categories').innerHTML = blocks || '<p class="empty">没有找到匹配的站子，换个关键词或筛选条件试试</p>';
   }
 
   // 搜索框
@@ -211,17 +229,31 @@
     renderSummary(words);
     renderCategories(words);
     if (searchHint) {
-      if (!words.length) {
+      const n = SITES.filter((s) => matchSite(s, words)).length;
+      const filtering = words.length || statusFilter !== 'all';
+      if (!filtering) {
         searchHint.hidden = true;
         searchHint.textContent = '';
       } else {
-        const n = SITES.filter((s) => matchSite(s, words)).length;
         searchHint.hidden = false;
-        searchHint.textContent = n ? `找到 ${n} 个匹配的站子` : '没有找到匹配的站子';
+        searchHint.textContent = n ? `找到 ${n} 个匹配的站子` : '没有找到匹配的站子，换个关键词或筛选条件试试';
       }
     }
   }
   if (siteSearch) siteSearch.addEventListener('input', renderSites);
+
+  // 状态筛选按钮
+  document.querySelectorAll('[data-status]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      statusFilter = btn.dataset.status;
+      document.querySelectorAll('[data-status]').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      renderSites();
+    });
+  });
 
   // 分类展开/收起
   document.addEventListener('click', (e) => {
@@ -266,7 +298,27 @@
     }
   });
 
+  /* ---------- 已移除的站子（折叠归档） ---------- */
+  function renderRemoved() {
+    const box = $('#removedList');
+    if (!box) return;
+    const list = typeof REMOVED_SITES !== 'undefined' && Array.isArray(REMOVED_SITES) ? REMOVED_SITES : [];
+    const wrap = $('#removedWrap');
+    if (!list.length) {
+      if (wrap) wrap.hidden = true;
+      return;
+    }
+    if (wrap) wrap.hidden = false;
+    box.innerHTML = list.map((r) => `
+      <li>
+        <span class="removed-name">${esc(r.name)}</span>
+        ${r.date ? `<span class="removed-date">${esc(r.date)}</span>` : ''}
+        ${r.reason ? `<span class="removed-reason">${esc(r.reason)}</span>` : ''}
+      </li>`).join('');
+  }
+
   renderSites();
+  renderRemoved();
 
   /* =========================================================
    * 功能二：我的站子备忘录（只存在本机浏览器 localStorage）
