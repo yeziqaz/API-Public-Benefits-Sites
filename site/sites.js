@@ -275,7 +275,7 @@ const SITES = [
     quota: '注册送福利礼包（超多次数卡）\n签到送 30 积分 + 10 rua 币（积分买次卡，rua 币直接消费）',
     register: '填写邀请码 lvP3',
     note: '站子很用心，画风可爱玩法丰富，完全适合 airp 新手',
-    warn: '爆雷：rua 拿爬虫二改 njj 的数据，还把 njj 放到了站子里\n站子塞的东西太多了，导致进站速度变慢；额度 30 天会清除',
+    warn: '爆雷：rua 拿爬虫二改 njj 的数据，还把 njj 放到了站子里\n站子塞的东西太多了，导致进站速度慢了点；额度 30 天会清除',
     status: 'ok',
   },
   {
@@ -611,12 +611,12 @@ const SITES = [
   {
     name: '初雪',
     category: 'checkin',
-    condition: '',
+    condition: '充值任意金额才能开启签到',
     link: 'https://thefirstsnow.net/sign-up?aff=i0Y7',
-    quota: '注册送 2.5，有签到（刚签到是 0.49）\n开业福利：4a / 3.8flash 0.08',
+    quota: '注册送 2.5，有签到（刚签到是 0.49）\n签到改为充任意金额才能开启\n开业福利：4a / 3.8flash 0.08',
     note: '站点换域名了，现在是 https://thefirstsnow.net',
     status: 'ok',
-    checked: '2026-12-01',
+    checked: '2026-12-10',
   },
   {
     name: '双子星',
@@ -1159,6 +1159,18 @@ const SITES = [
     quota: '无签到，注册送 10 额度（比例 1:1r）',
     register: '官方 QQ 群 1005183670',
     note: '主打抗截断模型',
+    status: 'ok',
+    checked: '2026-12-10',
+  },
+
+  {
+    name: '富江',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://富江.com/register?aff=5YEEML6A37V4',
+    models: 'GPT + 国模，国模可破甲',
+    quota: '注册无试吃\n12 月 15 号前邀请满 25 人，可解锁国模无限 token',
+    note: '想冲国模无限 token 的话，注意 12 月 15 号这个截止时间',
     status: 'ok',
     checked: '2026-12-10',
   },
