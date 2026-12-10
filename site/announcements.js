@@ -19,6 +19,32 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261210_01',
+    date: '2026-12-10',
+    title: '新增签到站 bazi / 方舟 / 溯星 / 千幻；新增无签到站 云彩',
+    content: '<strong>✅ 新增签到站：bazi（有条件签到）</strong><br>' +
+      '注册送 <strong>10 额度</strong>（比例 1:10），有签到；<strong>要充满 10r 才能开启签到</strong>。<br>' +
+      '注册要先<strong>答对 5 道小学数学题</strong>，答不过就注册不了。<br>' +
+      '<a href="https://api.baziapi.xyz/?aff=ymW6" target="_blank" rel="noopener">https://api.baziapi.xyz/?aff=ymW6</a><br><br>' +
+      '<strong>✅ 新增签到站：方舟（有条件签到）</strong><br>' +
+      '无试吃；<strong>邀请 5 人或充值 5r 才能签到</strong>。<br>' +
+      '进群绑定还能领一个 <strong>GPT6.1 的 2500 万订阅包</strong>。<br>' +
+      '<a href="https://arcabox.org/register?aff=YBTRNP34XR5J" target="_blank" rel="noopener">https://arcabox.org/register?aff=YBTRNP34XR5J</a><br><br>' +
+      '<strong>✅ 新增签到站：溯星（有条件签到）</strong><br>' +
+      '试吃 1，走邀请再 +0.5，共 <strong>1.5</strong>；签到 0.01～0.2。<br>' +
+      '<strong>需要进群 <code>521243702</code> 绑定后</strong>才能领试吃和签到。参考价格：3.8 是 0.015、太子 0.14。<br>' +
+      '邀请码：<code>VGJw</code><br>' +
+      '<a href="https://sxhh.online/sign-up?aff=VGJw" target="_blank" rel="noopener">https://sxhh.online/sign-up?aff=VGJw</a><br><br>' +
+      '<strong>✅ 新增签到站：千幻</strong><br>' +
+      '签到 <strong>20 积分</strong>（比例 1:100），是生图 / 生视频的站子。<br>' +
+      '<a href="https://qianhuan.net/register?ref=YWZYRMF2" target="_blank" rel="noopener">https://qianhuan.net/register?ref=YWZYRMF2</a><br><br>' +
+      '<strong>✅ 新增无签到站：云彩</strong><br>' +
+      '无签到，注册送 <strong>10 额度</strong>（1 额度约 1r），官方 QQ 群 <code>1005183670</code>。<br>' +
+      '主打<strong>抗截断模型</strong>：gemini-3.8-flash-抗截断 0.2 额度/次、gemini-4-neon-抗截断 0.8 额度/次、gemini-4-argon-抗截断 0.9 额度/次。<br>' +
+      '<a href="https://yuncai.chat/sign-up?aff=UcrX" target="_blank" rel="noopener">https://yuncai.chat/sign-up?aff=UcrX</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261209_01',
     date: '2026-12-09',
     title: '新增签到站 superfast / Liminality / 梦语；新增无签到站 six / 呆呆鸟 / 懒鱼',
