@@ -32,7 +32,7 @@
  * ========================================================= */
 
 /* 数据最后更新时间：改完内容记得一起改这个日期 */
-const DATA_UPDATED = '2026-12-09';
+const DATA_UPDATED = '2026-12-10';
 
 const CATEGORIES = [
   { id: 'pure',      name: '纯公益站',  desc: '无充值入口，仅签到、邀新获取额度' },
@@ -848,6 +848,50 @@ const SITES = [
     warn: '站点崩过需重新注册，额度找群 1045541629 补',
     status: 'ok',
   },
+  {
+    name: 'bazi',
+    category: 'checkin',
+    condition: '注册要答 5 道小学数学题，充满 10r 才开签到',
+    link: 'https://api.baziapi.xyz/?aff=ymW6',
+    quota: '注册送 10 额度（比例 1:10）\n充满 10r 才能开启签到',
+    register: '注册需要答对 5 道小学数学题',
+    note: '额度比例 1 比 10，注册门槛是答题',
+    status: 'ok',
+    checked: '2026-12-10',
+  },
+  {
+    name: '方舟',
+    category: 'checkin',
+    condition: '邀请 5 人或充值 5r 才能签到',
+    link: 'https://arcabox.org/register?aff=YBTRNP34XR5J',
+    quota: '无试吃\n进群绑定可领一个 GPT6.1 的 2500 万订阅包',
+    note: '额度按订阅包发放，进群绑定别忘了领',
+    status: 'ok',
+    checked: '2026-12-10',
+  },
+  {
+    name: '溯星',
+    category: 'checkin',
+    condition: '群里绑定后才能领试吃和签到',
+    link: 'https://sxhh.online/sign-up?aff=VGJw',
+    inviteCode: 'VGJw',
+    models: '有 0.015 的 3.8、0.14 的太子',
+    quota: '试吃 1，走邀请 +0.5，共 1.5\n签到 0.01～0.2',
+    register: '进群 521243702 绑定后领试吃和签到',
+    status: 'ok',
+    checked: '2026-12-10',
+  },
+  {
+    name: '千幻',
+    category: 'checkin',
+    condition: '',
+    link: 'https://qianhuan.net/register?ref=YWZYRMF2',
+    scope: '生图 / 生视频',
+    quota: '签到 20 积分（比例 1:100）',
+    note: '生图生视频站',
+    status: 'ok',
+    checked: '2026-12-10',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
@@ -1092,6 +1136,19 @@ const SITES = [
     note: '专门用来生图，不跑聊天',
     status: 'ok',
     checked: '2026-12-04',
+  },
+
+  {
+    name: '云彩',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://yuncai.chat/sign-up?aff=UcrX',
+    models: 'gemini-3.8-flash-抗截断 0.2 额度/次\ngemini-4-neon-抗截断 0.8 额度/次\ngemini-4-argon-抗截断 0.9 额度/次',
+    quota: '无签到，注册送 10 额度（比例 1:1r）',
+    register: '官方 QQ 群 1005183670',
+    note: '主打抗截断模型',
+    status: 'ok',
+    checked: '2026-12-10',
   },
 
   /* ==================== Coding 站 ==================== */
