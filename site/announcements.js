@@ -21,7 +21,7 @@ const ANNOUNCEMENTS = [
   {
     id: '20261210_01',
     date: '2026-12-10',
-    title: '新增签到站 bazi / 方舟 / 溯星 / 千幻；新增无签到站 云彩',
+    title: '新增签到站 bazi / 方舟 / 溯星 / 千幻 / 艾莉丝；新增无签到站 云彩',
     content: '<strong>✅ 新增签到站：bazi（有条件签到）</strong><br>' +
       '注册送 <strong>10 额度</strong>（比例 1:10），有签到；<strong>要充满 10r 才能开启签到</strong>。<br>' +
       '注册要先<strong>答对 5 道小学数学题</strong>，答不过就注册不了。<br>' +
@@ -38,6 +38,11 @@ const ANNOUNCEMENTS = [
       '<strong>✅ 新增签到站：千幻</strong><br>' +
       '签到 <strong>20 积分</strong>（比例 1:100），是生图 / 生视频的站子。<br>' +
       '<a href="https://qianhuan.net/register?ref=YWZYRMF2" target="_blank" rel="noopener">https://qianhuan.net/register?ref=YWZYRMF2</a><br><br>' +
+      '<strong>✅ 新增签到站：艾莉丝（有条件签到）</strong><br>' +
+      '进群绑定送试吃 <strong>20</strong>（比例 1:10）；<strong>每日在群内签到</strong>，签到 1～2 额度。<br>' +
+      '参考价格：太子 1.6 额度、3.8 是 0.16 额度。<br>' +
+      '群号：<code>1043654459</code><br>' +
+      '<a href="https://api.ailisi.uk/sign-up?aff=goxF" target="_blank" rel="noopener">https://api.ailisi.uk/sign-up?aff=goxF</a><br><br>' +
       '<strong>✅ 新增无签到站：云彩</strong><br>' +
       '无签到，注册送 <strong>10 额度</strong>（1 额度约 1r），官方 QQ 群 <code>1005183670</code>。<br>' +
       '主打<strong>抗截断模型</strong>：gemini-3.8-flash-抗截断 0.2 额度/次、gemini-4-neon-抗截断 0.8 额度/次、gemini-4-argon-抗截断 0.9 额度/次。<br>' +
