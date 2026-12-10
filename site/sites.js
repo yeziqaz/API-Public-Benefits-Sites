@@ -904,6 +904,15 @@ const SITES = [
     status: 'ok',
     checked: '2026-12-10',
   },
+  {
+    name: '十二月',
+    category: 'checkin',
+    condition: '充值后可开签到',
+    link: 'https://shieryue.org/sign-up?aff=oQT6',
+    quota: '注册送 0.5 额度\n充值后可开签到',
+    status: 'ok',
+    checked: '2026-12-10',
+  },
 
   /* ==================== 无签到站 ==================== */
   {

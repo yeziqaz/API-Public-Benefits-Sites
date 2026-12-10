@@ -21,7 +21,7 @@ const ANNOUNCEMENTS = [
   {
     id: '20261210_01',
     date: '2026-12-10',
-    title: '新增签到站 bazi / 方舟 / 溯星 / 千幻 / 艾莉丝；新增无签到站 云彩',
+    title: '新增签到站 bazi / 方舟 / 溯星 / 千幻 / 艾莉丝 / 十二月；新增无签到站 云彩 / 富江；初雪签到条件调整',
     content: '<strong>✅ 新增签到站：bazi（有条件签到）</strong><br>' +
       '注册送 <strong>10 额度</strong>（比例 1:10），有签到；<strong>要充满 10r 才能开启签到</strong>。<br>' +
       '注册要先<strong>答对 5 道小学数学题</strong>，答不过就注册不了。<br>' +
@@ -46,7 +46,17 @@ const ANNOUNCEMENTS = [
       '<strong>✅ 新增无签到站：云彩</strong><br>' +
       '无签到，注册送 <strong>10 额度</strong>（1 额度约 1r），官方 QQ 群 <code>1005183670</code>。<br>' +
       '主打<strong>抗截断模型</strong>：gemini-3.8-flash-抗截断 0.2 额度/次、gemini-4-neon-抗截断 0.8 额度/次、gemini-4-argon-抗截断 0.9 额度/次。<br>' +
-      '<a href="https://yuncai.chat/sign-up?aff=UcrX" target="_blank" rel="noopener">https://yuncai.chat/sign-up?aff=UcrX</a>',
+      '<a href="https://yuncai.chat/sign-up?aff=UcrX" target="_blank" rel="noopener">https://yuncai.chat/sign-up?aff=UcrX</a><br><br>' +
+      '<strong>✅ 新增签到站：十二月（有条件签到）</strong><br>' +
+      '注册送 <strong>0.5 额度</strong>；<strong>充值后可开签到</strong>。<br>' +
+      '<a href="https://shieryue.org/sign-up?aff=oQT6" target="_blank" rel="noopener">https://shieryue.org/sign-up?aff=oQT6</a><br><br>' +
+      '<strong>✅ 新增无签到站：富江</strong><br>' +
+      '注册无试吃，无签到；<strong>GPT + 国模，国模可破甲</strong>。<br>' +
+      '<strong>12 月 15 号前邀请满 25 人</strong>，可解锁国模无限 token。<br>' +
+      '<a href="https://富江.com/register?aff=5YEEML6A37V4" target="_blank" rel="noopener">https://富江.com/register?aff=5YEEML6A37V4</a><br><br>' +
+      '<strong>📝 初雪签到条件调整</strong><br>' +
+      '签到改为<strong>充值任意金额</strong>就能开启；注册送 2.5（刚签到是 0.49），开业福利 4a / 3.8flash 0.08。<br>' +
+      '<a href="https://thefirstsnow.net/sign-up?aff=i0Y7" target="_blank" rel="noopener">https://thefirstsnow.net/sign-up?aff=i0Y7</a>',
     type: 'newsite',
   },
   {
