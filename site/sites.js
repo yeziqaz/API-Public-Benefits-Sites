@@ -913,6 +913,15 @@ const SITES = [
     status: 'ok',
     checked: '2026-12-10',
   },
+  {
+    name: '银杏',
+    category: 'checkin',
+    condition: '',
+    link: 'https://open.taikoapi.com/sign-up?aff=rJqL',
+    quota: '注册送 2\n有签到\n双十二有双倍充值活动',
+    status: 'ok',
+    checked: '2026-12-10',
+  },
 
   /* ==================== 无签到站 ==================== */
   {

@@ -21,7 +21,7 @@ const ANNOUNCEMENTS = [
   {
     id: '20261210_01',
     date: '2026-12-10',
-    title: '新增签到站 bazi / 方舟 / 溯星 / 千幻 / 艾莉丝 / 十二月；新增无签到站 云彩 / 富江；初雪签到条件调整',
+    title: '新增签到站 bazi / 方舟 / 溯星 / 千幻 / 艾莉丝 / 十二月 / 银杏；新增无签到站 云彩 / 富江；初雪签到条件调整',
     content: '<strong>✅ 新增签到站：bazi（有条件签到）</strong><br>' +
       '注册送 <strong>10 额度</strong>（比例 1:10），有签到；<strong>要充满 10r 才能开启签到</strong>。<br>' +
       '注册要先<strong>答对 5 道小学数学题</strong>，答不过就注册不了。<br>' +
@@ -56,7 +56,10 @@ const ANNOUNCEMENTS = [
       '<a href="https://富江.com/register?aff=5YEEML6A37V4" target="_blank" rel="noopener">https://富江.com/register?aff=5YEEML6A37V4</a><br><br>' +
       '<strong>📝 初雪签到条件调整</strong><br>' +
       '签到改为<strong>充值任意金额</strong>就能开启；注册送 2.5（刚签到是 0.49），开业福利 4a / 3.8flash 0.08。<br>' +
-      '<a href="https://thefirstsnow.net/sign-up?aff=i0Y7" target="_blank" rel="noopener">https://thefirstsnow.net/sign-up?aff=i0Y7</a>',
+      '<a href="https://thefirstsnow.net/sign-up?aff=i0Y7" target="_blank" rel="noopener">https://thefirstsnow.net/sign-up?aff=i0Y7</a><br><br>' +
+      '<strong>✅ 新增签到站：银杏</strong><br>' +
+      '注册送 <strong>2</strong>，有签到；<strong>双十二有双倍充值活动</strong>。<br>' +
+      '<a href="https://open.taikoapi.com/sign-up?aff=rJqL" target="_blank" rel="noopener">https://open.taikoapi.com/sign-up?aff=rJqL</a>',
     type: 'newsite',
   },
   {
