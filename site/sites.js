@@ -788,17 +788,6 @@ const SITES = [
     checked: '2026-12-07',
   },
   {
-    name: '路明非',
-    category: 'checkin',
-    condition: '需进群找群主领额度',
-    link: 'https://lumingfei.cc/sign-up?aff=l0rV',
-    models: '现在有 0.2 额度的 3.8、0.3 额度的 4h，后面会上太子等',
-    quota: '试吃 10 额度（比例 1:10）；签到 5 额度',
-    register: '进群找群主 615894348 领额度',
-    status: 'ok',
-    checked: '2026-12-08',
-  },
-  {
     name: '不是药神',
     category: 'checkin',
     condition: '',
@@ -856,7 +845,7 @@ const SITES = [
     condition: '邀请 5 人或充值 5r 才能签到',
     link: 'https://arcabox.org/register?aff=YBTRNP34XR5J',
     quota: '无试吃\n进群绑定可领一个 GPT6.1 的 2500 万订阅包',
-    note: '额度按订阅包发放，进群绑定别忘了领',
+    note: '额度按订阅包发放，进群绑定别��了领',
     status: 'ok',
     checked: '2026-12-10',
   },
@@ -1255,4 +1244,5 @@ const REMOVED_SITES = [
   { name: 'zooAPI', date: '2026-11-25', reason: '已从合集删除，不再收录' },
   { name: 'midalo', date: '2026-11', reason: '站点已失效' },
   { name: '若恒', date: '2026-12-02', reason: '取消推荐，从合集移除' },
+  { name: '路明非', date: '2026-12-12', reason: '取消推荐，从合集移除' },
 ];
