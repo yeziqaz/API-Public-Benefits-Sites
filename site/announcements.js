@@ -21,10 +21,13 @@ const ANNOUNCEMENTS = [
   {
     id: '20261212_01',
     date: '2026-12-12',
-    title: '茉莉冰茶换网址',
+    title: '茉莉冰茶换网址；新增签到站 语渡',
     content: '<strong>📝 茉莉冰茶换网址</strong><br>' +
       '站点从 http://45.205.31.214 换成了 <a href="https://b.molibingcha.xyz" target="_blank" rel="noopener">https://b.molibingcha.xyz</a>，注册链接跟着换成：<br>' +
-      '<a href="https://b.molibingcha.xyz/sign-up?aff=6Bxk" target="_blank" rel="noopener">https://b.molibingcha.xyz/sign-up?aff=6Bxk</a>',
+      '<a href="https://b.molibingcha.xyz/sign-up?aff=6Bxk" target="_blank" rel="noopener">https://b.molibingcha.xyz/sign-up?aff=6Bxk</a><br><br>' +
+      '<strong>✅ 新增签到站：语渡</strong><br>' +
+      '注册送 <strong>5</strong>；<strong>进群再加 10 额度</strong>（比例 1:10），有签到。<br>' +
+      '<a href="https://yuduapi.com/sign-up?aff=2S13" target="_blank" rel="noopener">https://yuduapi.com/sign-up?aff=2S13</a>',
     type: 'update',
   },
   {

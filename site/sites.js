@@ -923,6 +923,15 @@ const SITES = [
     status: 'ok',
     checked: '2026-12-10',
   },
+  {
+    name: '语渡',
+    category: 'checkin',
+    condition: '',
+    link: 'https://yuduapi.com/sign-up?aff=2S13',
+    quota: '注册送 5\n进群再加 10 额度（比例 1:10）\n有签到',
+    status: 'ok',
+    checked: '2026-12-12',
+  },
 
   /* ==================== 无签到站 ==================== */
   {
