@@ -114,7 +114,7 @@
 | [梦语](https://yumetalk.cloud/sign-up?aff=u98B) | 注册送 1，有签到 | — | ✅ 可用 | 2026-12-09 |
 | [幸运熊](https://lucky-bear.asia/sign-up?aff=kz58) | 走邀请链接试吃 2，有签到 | — | ✅ 可用 | — |
 | [bazi](https://api.baziapi.xyz/?aff=ymW6) | 注册送 10 额度（比例 1:10）；充满 10r 才能开启签到 | 额度比例 1 比 10，注册门槛是答题 | ✅ 可用 | 2026-12-10 |
-| [方舟](https://arcabox.org/register?aff=YBTRNP34XR5J) | 无试吃；进群绑定可领一个 GPT6.1 的 2500 万订阅包 | 额度按订阅包发放，进群绑定别��了领 | ✅ 可用 | 2026-12-10 |
+| [方舟](https://arcabox.org/register?aff=YBTRNP34XR5J) | 无试吃；进群绑定可领一个 GPT6.1 的 2500 万订阅包 | 额度按订阅包发放，进群绑定后��得领 | ✅ 可用 | 2026-12-10 |
 | [溯星](https://sxhh.online/sign-up?aff=VGJw) | 试吃 1，走邀请 +0.5，共 1.5；签到 0.01～0.2 | 有 0.015 的 3.8、0.14 的太子 | ✅ 可用 | 2026-12-10 |
 | [千幻](https://qianhuan.net/register?ref=YWZYRMF2) | 签到 20 积分（比例 1:100） | 生图生视频站 | ✅ 可用 | 2026-12-10 |
 | [艾莉丝](https://api.ailisi.uk/sign-up?aff=goxF) | 进群绑定送试吃 20（比例 1:10）；每日群内签到 1～2 额度 | 太子 1.6 额度、3.8 是 0.16 额度；额度比例 1 比 10，签到在群里做 | ✅ 可用 | 2026-12-10 |
