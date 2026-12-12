@@ -845,7 +845,6 @@ const SITES = [
     condition: '邀请 5 人或充值 5r 才能签到',
     link: 'https://arcabox.org/register?aff=YBTRNP34XR5J',
     quota: '无试吃\n进群绑定可领一个 GPT6.1 的 2500 万订阅包',
-    note: '额度按订阅包发放，进群绑定后��得领',
     status: 'ok',
     checked: '2026-12-10',
   },
