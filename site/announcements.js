@@ -19,6 +19,15 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261212_01',
+    date: '2026-12-12',
+    title: '茉莉冰茶换网址',
+    content: '<strong>📝 茉莉冰茶换网址</strong><br>' +
+      '站点从 http://45.205.31.214 换成了 <a href="https://b.molibingcha.xyz" target="_blank" rel="noopener">https://b.molibingcha.xyz</a>，注册链接跟着换成：<br>' +
+      '<a href="https://b.molibingcha.xyz/sign-up?aff=6Bxk" target="_blank" rel="noopener">https://b.molibingcha.xyz/sign-up?aff=6Bxk</a>',
+    type: 'update',
+  },
+  {
     id: '20261210_01',
     date: '2026-12-10',
     title: '新增签到站 bazi / 方舟 / 溯星 / 千幻 / 艾莉丝 / 十二月 / 银杏；新增无签到站 云彩 / 富江；初雪签到条件调整',

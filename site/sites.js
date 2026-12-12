@@ -414,10 +414,11 @@ const SITES = [
     name: '茉莉冰茶',
     category: 'checkin',
     condition: '',
-    link: 'http://45.205.31.214/sign-up?aff=6Bxk',
+    link: 'https://b.molibingcha.xyz/sign-up?aff=6Bxk',
     quota: '试吃 1，签到 0.05 左右',
-    warn: 'http 地址，注意数据安全',
+    note: '站点换网址了，现在是 https://b.molibingcha.xyz',
     status: 'ok',
+    checked: '2026-12-12',
   },
   {
     name: 'velunqi',

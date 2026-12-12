@@ -69,7 +69,7 @@
 | [stoneAPI](https://stoneapi.cn/sign-up?aff=OI62) | 签到一次给 0.1～0.3（参考：哈基米 3.8flash 0.01、太子 0.08、小克 0.08） | 新签到站 | ✅ 可用 | — |
 | [橘子](https://ai.juziai.cc/sign-up?aff=WacG) | 试吃 1，进群奖励 1.5 | 新签到站，进群还能多拿 1.5 奖励 | ✅ 可用 | — |
 | [tacklekey](https://tacklekey.com/sign-up?aff=mqcp) | 签到给 0.07 左右 | — | ✅ 可用 | — |
-| [茉莉冰茶](http://45.205.31.214/sign-up?aff=6Bxk) | 试吃 1，签到 0.05 左右 | — | ✅ 可用 | — |
+| [茉莉冰茶](https://b.molibingcha.xyz/sign-up?aff=6Bxk) | 试吃 1，签到 0.05 左右 | 站点换网址了，现在是 https://b.molibingcha.xyz | ✅ 可用 | 2026-12-12 |
 | [velunqi](https://velunqi.asia/sign-up?aff=amE8) | 试吃 15，签到 1～5，按量计费 | — | ✅ 可用 | — |
 | [舒芙蕾](https://shufulei.net/register?aff=wuWa) | 无试吃，有签到且可攒签到 | — | ✅ 可用 | — |
 | [月栖](https://yueqiai.top/sign-up?aff=OMz4) | 试吃 1.5；前一天有调用第二天才能签到 | — | ✅ 可用 | — |
