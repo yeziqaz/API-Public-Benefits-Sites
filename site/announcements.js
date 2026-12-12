@@ -21,13 +21,18 @@ const ANNOUNCEMENTS = [
   {
     id: '20261212_01',
     date: '2026-12-12',
-    title: '茉莉冰茶换网址；新增签到站 语渡',
+    title: '茉莉冰茶换网址；新增签到站 语渡；Liminality 取消签到；移除 路明非',
     content: '<strong>📝 茉莉冰茶换网址</strong><br>' +
       '站点从 http://45.205.31.214 换成了 <a href="https://b.molibingcha.xyz" target="_blank" rel="noopener">https://b.molibingcha.xyz</a>，注册链接跟着换成：<br>' +
       '<a href="https://b.molibingcha.xyz/sign-up?aff=6Bxk" target="_blank" rel="noopener">https://b.molibingcha.xyz/sign-up?aff=6Bxk</a><br><br>' +
       '<strong>✅ 新增签到站：语渡</strong><br>' +
       '注册送 <strong>5</strong>；<strong>进群再加 10 额度</strong>（比例 1:10），有签到。<br>' +
-      '<a href="https://yuduapi.com/sign-up?aff=2S13" target="_blank" rel="noopener">https://yuduapi.com/sign-up?aff=2S13</a>',
+      '<a href="https://yuduapi.com/sign-up?aff=2S13" target="_blank" rel="noopener">https://yuduapi.com/sign-up?aff=2S13</a><br><br>' +
+      '<strong>📝 Liminality 取消签到</strong><br>' +
+      '站子取消签到了，已从签到站挪到无签到站；额度比例改成 <strong>1 比 1</strong>，站内旧数值都要除以 100（原来注册送 50、签到 100，现在是注册送约 0.5）。<br>' +
+      '<a href="https://beizhi.dedyn.io/sign-up?aff=qqVy" target="_blank" rel="noopener">https://beizhi.dedyn.io/sign-up?aff=qqVy</a><br><br>' +
+      '<strong>📝 移除站子：路明非</strong><br>' +
+      '已取消推荐，站子信息从合集里撤下，记入「已移除」区块，不建议再充值或继续使用。',
     type: 'update',
   },
   {
@@ -103,12 +108,8 @@ const ANNOUNCEMENTS = [
   {
     id: '20261208_01',
     date: '2026-12-08',
-    title: '新增签到站：路明非、不是药神',
-    content: '<strong>✅ 新增签到站：路明非</strong><br>' +
-      '试吃 10 额度（比例 1:10），签到 5 额度；<strong>需要进群找群主领额度</strong>，群主 QQ <code>615894348</code>。<br>' +
-      '现在有 0.2 额度的 3.8、0.3 额度的 4h，后面会上太子那些。<br>' +
-      '<a href="https://lumingfei.cc/sign-up?aff=l0rV" target="_blank" rel="noopener">https://lumingfei.cc/sign-up?aff=l0rV</a><br><br>' +
-      '<strong>✅ 新增签到站：不是药神</strong><br>' +
+    title: '新增签到站：不是药神',
+    content: '<strong>✅ 新增签到站：不是药神</strong><br>' +
       '试吃 2，进群再加 10；签到<strong>每日递增</strong>：第一天 0.1、第二天 0.2、第三天 0.3，依次累加。<br>' +
       '群号 <code>237079777</code>，邀请码 <code>ALH2EQ6MKR9Q</code>。<br>' +
       '<a href="https://notyaoshen.com/register?aff=ALH2EQ6MKR9Q" target="_blank" rel="noopener">https://notyaoshen.com/register?aff=ALH2EQ6MKR9Q</a>',
