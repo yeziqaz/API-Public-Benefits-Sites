@@ -32,7 +32,7 @@
  * ========================================================= */
 
 /* 数据最后更新时间：改完内容记得一起改这个日期 */
-const DATA_UPDATED = '2026-12-10';
+const DATA_UPDATED = '2026-12-12';
 
 const CATEGORIES = [
   { id: 'pure',      name: '纯公益站',  desc: '无充值入口，仅签到、邀新获取额度' },
@@ -821,16 +821,6 @@ const SITES = [
     checked: '2026-12-09',
   },
   {
-    name: 'Liminality',
-    category: 'checkin',
-    condition: '',
-    link: 'https://beizhi.dedyn.io/sign-up?aff=qqVy',
-    models: '哈基米 3 系列（包括 3.8）都是 2 额度一次',
-    quota: '注册送 50 额度（0.25）；签到最高可得 100 额度',
-    status: 'ok',
-    checked: '2026-12-09',
-  },
-  {
     name: '梦语',
     category: 'checkin',
     condition: '',
@@ -1201,6 +1191,18 @@ const SITES = [
     note: '想冲国模无限 token 的话，注意 12 月 15 号这个截止时间',
     status: 'ok',
     checked: '2026-12-10',
+  },
+
+  {
+    name: 'Liminality',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://beizhi.dedyn.io/sign-up?aff=qqVy',
+    models: '哈基米 3 系列（包括 3.8）0.02 额度一次',
+    quota: '已取消签到，注册送约 0.5 额度\n额度改成 1 比 1，站内旧数值都要除以 100',
+    note: '原来是 1 比 200（注册送 50、签到 100），现在改成 1 比 1，数字全部除以 100',
+    status: 'ok',
+    checked: '2026-12-12',
   },
 
   /* ==================== Coding 站 ==================== */
