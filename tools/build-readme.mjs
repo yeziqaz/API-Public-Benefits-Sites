@@ -1,12 +1,15 @@
 #!/usr/bin/env node
 /**
- * 从 site/sites.js 自动生成 README.md
+ * 从 site/ 下的站点数据文件自动生成 README.md
  * ---------------------------------------------------------
  * 用法：
  *   node tools/build-readme.mjs            生成精简版（默认，只到表格）
  *   node tools/build-readme.mjs --details  连每个站点的详情一起生成
  *
- * 以后只需要改 site/sites.js，再跑一次这个脚本，README 就跟着更新，
+ * 数据按分类拆成了 4 个文件：
+ *   site/sites-pure.js / sites-checkin.js / sites-nocheckin.js / sites-coding.js
+ * 再由 site/sites.js 汇总成 SITES。
+ * 改完任意一个数据文件，跑一次这个脚本，README 就跟着更新，
  * 不用再手动维护两份数据。push 到 main 时 GitHub Action 也会自动跑一次。
  */
 import fs from 'node:fs';
@@ -15,11 +18,14 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const sitesPath = path.join(root, 'site', 'sites.js');
+const siteDir = path.join(root, 'site');
 const readmePath = path.join(root, 'README.md');
 
-/* ---------- 读取并执行 sites.js，拿到数据 ---------- */
-const code = fs.readFileSync(sitesPath, 'utf8');
+/* ---------- 读取并执行站点数据，拿到数据 ---------- */
+// 顺序不能乱：4 个分类文件要先于 sites.js（sites.js 里用它们拼 SITES）
+const SITE_FILES = ['sites-pure.js', 'sites-checkin.js', 'sites-nocheckin.js', 'sites-coding.js', 'sites.js'];
+
+const code = SITE_FILES.map((file) => fs.readFileSync(path.join(siteDir, file), 'utf8')).join('\n');
 const sandbox = { window: {}, console };
 vm.createContext(sandbox);
 vm.runInContext(
@@ -34,7 +40,7 @@ vm.runInContext(
 const { SITES, CATEGORIES, REMOVED_SITES, DATA_UPDATED } = sandbox.__out;
 
 if (!Array.isArray(SITES) || !SITES.length) {
-  console.error('× 没能从 site/sites.js 读到站点数据');
+  console.error('× 没能从 site/ 的站点数据文件读到站点数据');
   process.exit(1);
 }
 
@@ -64,7 +70,7 @@ const anchor = (name) =>
   name
     .trim()
     .toLowerCase()
-    .replace(/[（）()【】\[\]「」『』，,。.、：:；;！!？?/\\|"'"'`~@#$%^&*+=<>]/g, '')
+    .replace(/[（）()【】\[\]「」『』，,。.、：:；;！!？?/\\|"'“”‘’`~@#$%^&*+=<>]/g, '')
     .replace(/\s+/g, '-');
 
 const checkedOf = (s) => s.checked || '';
