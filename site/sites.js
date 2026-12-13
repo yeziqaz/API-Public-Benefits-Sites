@@ -32,7 +32,7 @@
  * ========================================================= */
 
 /* 数据最后更新时间：改完内容记得一起改这个日期 */
-const DATA_UPDATED = '2026-12-12';
+const DATA_UPDATED = '2026-12-13';
 
 const CATEGORIES = [
   { id: 'pure',      name: '纯公益站',  desc: '无充值入口，仅签到、邀新获取额度' },
@@ -909,6 +909,17 @@ const SITES = [
     quota: '注册送 5\n进群再加 10 额度（比例 1:10）\n有签到',
     status: 'ok',
     checked: '2026-12-12',
+  },
+  {
+    name: '1gg',
+    category: 'checkin',
+    condition: '',
+    link: 'https://1ggai.top/register?aff=XB4VQ6L34T2C',
+    quota: '注册试吃 5 额度（约 5 元）\n进群再领 1 额度\n侧边有每日签到，签到积分递增，100 积分 = 1 元',
+    register: '进群 1055771781 领 1 额度',
+    note: '新站子，现在还能参与抽奖拿 5 额度，全场 0.03',
+    status: 'ok',
+    checked: '2026-12-13',
   },
 
   /* ==================== 无签到站 ==================== */
