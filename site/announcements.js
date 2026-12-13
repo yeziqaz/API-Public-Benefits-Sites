@@ -19,6 +19,17 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261213_01',
+    date: '2026-12-13',
+    title: '新增签到站：1gg',
+    content: '<strong>✅ 新增签到站：1gg</strong><br>' +
+      '新站子，注册试吃 <strong>5 额度</strong>（约 5 元）；进群再领 <strong>1 额度</strong>，群号 <code>1055771781</code>。<br>' +
+      '侧边有每日签到，签到积分递增，<strong>100 积分 = 1 元</strong>。<br>' +
+      '现在还能参与抽奖拿 <strong>5 额度</strong>，全场 0.03。<br>' +
+      '<a href="https://1ggai.top/register?aff=XB4VQ6L34T2C" target="_blank" rel="noopener">https://1ggai.top/register?aff=XB4VQ6L34T2C</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261212_01',
     date: '2026-12-12',
     title: '茉莉冰茶换网址；新增签到站 语渡；Liminality 取消签到；移除 路明非',
