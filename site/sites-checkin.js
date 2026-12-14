@@ -837,4 +837,23 @@ const SITES_CHECKIN = [
     status: 'ok',
     checked: '2026-12-13',
   },
+  {
+    name: '柠檬',
+    category: 'checkin',
+    condition: '',
+    link: 'https://new.lemonapi.site/sign-up?aff=921A',
+    models: '3.8 是 0.012、太子 0.063',
+    quota: '试吃 0.1，有签到',
+    status: 'ok',
+    checked: '2026-12-13',
+  },
+  {
+    name: 'vc',
+    category: 'checkin',
+    condition: '',
+    link: 'https://sub.vcnovb.cn/register?aff=6HEXMJ3KP7LF',
+    quota: '赠金 5\n签到 0.1～1\n按量计费',
+    status: 'ok',
+    checked: '2026-12-13',
+  },
 ];
