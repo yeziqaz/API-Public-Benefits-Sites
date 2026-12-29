@@ -284,5 +284,15 @@ const SITES_NOCHECKIN = [
     note: '原来是 1 比 200（注册送 50、签到 100），现在改成 1 比 1，数字全部除以 100',
     status: 'ok',
     checked: '2026-12-12',
+  },  
+  {
+    name: '硅基流动',
+    category: 'nocheckin',
+    condition: 'PC端实名认证',
+    link: 'https://cloud.siliconflow.cn/i/R9ROBqfm',
+    quota: '新用户注册实名共 ¥32 代金券\n认证专享礼 ¥16 活动中心手动领取 + 邀请券 ¥16 自动到账\n活动至 2026-12-31，到期后可移除；链接含邀请链接',
+    note: '官方活动公告（核验来源）：https://www.siliconflow.cn/developer-talk/od7wj9rr23p95uhihmhrombp',
+    status: 'ok',
+    checked: '2026-12-29',
   },
 ];
