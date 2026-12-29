@@ -63,4 +63,5 @@ const REMOVED_SITES = [
   { name: 'midalo', date: '2026-11', reason: '站点已失效' },
   { name: '若恒', date: '2026-12-02', reason: '取消推荐，从合集移除' },
   { name: '路明非', date: '2026-12-12', reason: '取消推荐，从合集移除' },
+  { name: '晚晚舟', date: '2026-12-29', reason: '不推荐，已撤下邀请链接' },
 ];

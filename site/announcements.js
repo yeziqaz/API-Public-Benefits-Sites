@@ -21,12 +21,14 @@ const ANNOUNCEMENTS = [
   {
     id: '20261229_01',
     date: '2026-12-29',
-    title: '新增无签到站：1route',
+    title: '新增无签到站：1route；移除站子：晚晚舟',
     content: '<strong>✅ 新增无签到站：1route</strong><br>' +
       '注册送 <strong>0.2 额度</strong>，<strong>无签到</strong>。<br>' +
       '模型很全，都是<strong>按量计费</strong>；貌似是好几个站子的上游。<br>' +
-      '<a href="https://www.1route.dev/register?aff=ENYPLGBJ5P5K" target="_blank" rel="noopener">https://www.1route.dev/register?aff=ENYPLGBJ5P5K</a>',
-    type: 'newsite',
+      '<a href="https://www.1route.dev/register?aff=ENYPLGBJ5P5K" target="_blank" rel="noopener">https://www.1route.dev/register?aff=ENYPLGBJ5P5K</a><br><br>' +
+      '<strong>📝 移除站子：晚晚舟（不推荐）</strong><br>' +
+      '已取消推荐，站子信息和邀请链接都从合集里撤下，记入「<strong>已移除</strong>」区块，不建议再充值或继续使用。',
+    type: 'update',
   },
   {
     id: '20261213_01',
@@ -575,7 +577,7 @@ const ANNOUNCEMENTS = [
       '<a href="https://api.catcat.top/sign-up?aff=kBJL" target="_blank" rel="noopener">https://api.catcat.top/sign-up?aff=kBJL</a><br><br>' +
       '<strong>🔓 晚晚舟重新开放注册（开放至 11 月 11 日）</strong><br>' +
       '之前是邀请 5 人开永久签到，后面又变成了 10 人或充 20，争议蛮大的，很多人骂。不过开签到后每日固定送 1 额度，按次能吃 25 次小克或 100 次哈基米，按量会更划算，有条件的还是可以冲一波。<br>' +
-      '<a href="https://wanwanzhou.top/register?aff=PECCV33UH8P4" target="_blank" rel="noopener">https://wanwanzhou.top/register?aff=PECCV33UH8P4</a>',
+      '（链接已撤下）',
     type: 'newsite',
   },
   {

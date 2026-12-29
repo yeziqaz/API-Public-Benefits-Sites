@@ -116,17 +116,6 @@ const SITES_CHECKIN = [
     status: 'ok',
   },
   {
-    name: '晚晚舟',
-    category: 'checkin',
-    condition: '要拉 5 个人才能签到',
-    link: 'https://wanwanzhou.top/register?aff=PECCV33UH8P4',
-    scope: '日常聊天，另有编程专用站（此链接为日常使用站）',
-    models: '主流模型都有，模型很全',
-    quota: '签到固定给 1，很划算：按次一次签到能吃 100 次哈基米、25 次克，按量会更划算\n不用邀请链接试吃 0.5，用邀请链接试吃 1',
-    note: '由于前期宣传拉人签到很败好感，除此之外很推荐',
-    status: 'ok',
-  },
-  {
     name: '慧慧云',
     category: 'checkin',
     condition: '邀请 5 人或充 5r 才可签到',
