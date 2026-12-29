@@ -19,6 +19,16 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261229_01',
+    date: '2026-12-29',
+    title: '新增无签到站：1route',
+    content: '<strong>✅ 新增无签到站：1route</strong><br>' +
+      '注册送 <strong>0.2 额度</strong>，<strong>无签到</strong>。<br>' +
+      '模型很全，都是<strong>按量计费</strong>；貌似是好几个站子的上游。<br>' +
+      '<a href="https://www.1route.dev/register?aff=ENYPLGBJ5P5K" target="_blank" rel="noopener">https://www.1route.dev/register?aff=ENYPLGBJ5P5K</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261213_01',
     date: '2026-12-13',
     title: '新增签到站：1gg',
