@@ -21,11 +21,14 @@ const ANNOUNCEMENTS = [
   {
     id: '20261229_01',
     date: '2026-12-29',
-    title: '新增无签到站：1route；移除站子：晚晚舟',
+    title: '新增无签到站 1route、Coding 站 runcomputer；移除站子：晚晚舟',
     content: '<strong>✅ 新增无签到站：1route</strong><br>' +
       '注册送 <strong>0.2 额度</strong>，<strong>无签到</strong>。<br>' +
       '模型很全，都是<strong>按量计费</strong>；貌似是好几个站子的上游。<br>' +
       '<a href="https://www.1route.dev/register?aff=ENYPLGBJ5P5K" target="_blank" rel="noopener">https://www.1route.dev/register?aff=ENYPLGBJ5P5K</a><br><br>' +
+      '<strong>✅ 新增 Coding 站：runcomputer</strong><br>' +
+      '编程站，<strong>无签到、无试吃</strong>，站内类似网关。<br>' +
+      '<a href="https://runcomputer.id/a/85238" target="_blank" rel="noopener">https://runcomputer.id/a/85238</a><br><br>' +
       '<strong>📝 移除站子：晚晚舟（不推荐）</strong><br>' +
       '已取消推荐，站子信息和邀请链接都从合集里撤下，记入「<strong>已移除</strong>」区块，不建议再充值或继续使用。',
     type: 'update',

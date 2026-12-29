@@ -41,4 +41,15 @@ const SITES_CODING = [
     note: '用量受全站和 3h 窗口限制',
     status: 'ok',
   },
+  {
+    name: 'runcomputer',
+    category: 'coding',
+    condition: '',
+    link: 'https://runcomputer.id/a/85238',
+    scope: 'Coding',
+    quota: '无签到，无试吃',
+    note: '站内类似网关',
+    status: 'ok',
+    checked: '2026-12-29',
+  },
 ];

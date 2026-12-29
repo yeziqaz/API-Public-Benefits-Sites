@@ -12,8 +12,8 @@
 ## 📊 当前收录
 
 - 数据更新：**2026-12-29**
-- 收录站点：**119** 个
-- 状态分布：✅ 可用 108　/　🔒 暂停注册 11
+- 收录站点：**120** 个
+- 状态分布：✅ 可用 109　/　🔒 暂停注册 11
 
 > 状态说明：✅ 可用　⚠️ 不稳定 / 需排队 / 需错峰　🔒 暂停注册　❌ 已失效
 
@@ -158,7 +158,7 @@
 | [Liminality](https://beizhi.dedyn.io/sign-up?aff=qqVy) | 已取消签到，注册送约 0.5 额度；额度改成 1 比 1，站内旧数值都要除以 100 | 哈基米 3 系列（包括 3.8）0.02 额度一次；原来是 1 比 200（注册送 50、签到 100），现在改成 1 比 1，数字全部除以 100 | ✅ 可用 | 2026-12-12 |
 | [1route](https://www.1route.dev/register?aff=ENYPLGBJ5P5K) | 注册送 0.2，无签到 | 模型很全，都是按量计费；貌似是好几个站子的上游 | ✅ 可用 | 2026-12-29 |
 
-## Coding 站（3）
+## Coding 站（4）
 
 > 仅 Coding 专用（前面列举的站子也可能支持 Coding，只是这个分类专门收录只能用于 Coding 的站点）
 
@@ -167,6 +167,7 @@
 | [Axis ai](https://ai.onyxaxis.org/register?invite=8KQ5C724) | — | 一般会有 claude / gpt / DeepSeek / gemini 等，但是并不一定，会波动；使用时要关注模型可用性；响应较慢，适用于夜猫子作息颠倒的人 | ✅ 可用 | — |
 | [AnyRouter](https://anyrouter.top/register?aff=j0lk) | 注册 150+，每日签到 25 | Claude 系列、GPT 系列；纯公益,真的很推荐 | ✅ 可用 | — |
 | [ShareChat](https://new.sharedchat.cc/list/#/register?i=TgQc3) | 签到额度当日有效，每 3h 轮换恢复 | GPT-5.6 sol；用量受全站和 3h 窗口限制 | ✅ 可用 | — |
+| [runcomputer](https://runcomputer.id/a/85238) | 无签到，无试吃 | 站内类似网关 | ✅ 可用 | 2026-12-29 |
 
 ---
 
