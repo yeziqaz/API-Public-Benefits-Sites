@@ -285,4 +285,16 @@ const SITES_NOCHECKIN = [
     status: 'ok',
     checked: '2026-12-12',
   },
+
+  {
+    name: '1route',
+    category: 'nocheckin',
+    condition: '',
+    link: 'https://www.1route.dev/register?aff=ENYPLGBJ5P5K',
+    models: '模型很全，都是按量计费',
+    quota: '注册送 0.2，无签到',
+    note: '貌似是好几个站子的上游',
+    status: 'ok',
+    checked: '2026-12-29',
+  },
 ];
