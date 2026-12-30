@@ -11,7 +11,7 @@
 
 ## 📊 当前收录
 
-- 数据更新：**2026-12-29**
+- 数据更新：**2026-12-30**
 - 收录站点：**120** 个
 - 状态分布：✅ 可用 109　/　🔒 暂停注册 11
 
@@ -135,7 +135,7 @@
 | [布丁熊](https://ai.hyperx.one/sign-up?aff=Fnzy) | 不可签到，注册送 0.5 币 | 模型虽然比较少，但是全，DeepSeek / claude / gpt / gemini / glm 等，有太子可吃；参考：gemini0.03/次 | ✅ 可用 | — |
 | [AnAn](https://api.waianan.com/sign-up?aff=4I00) | 注册送 0.5，无签到 | 薄甲 3.8 免费；很好吃，没注册的可以先注册着 | 🔒 暂停注册 · 已停止注册 | — |
 | [sta1n](https://cdn.sta1n.cn/sign-up?aff=Dwor) | 试吃 30 币 | 瓜比较多 | ✅ 可用 | — |
-| [卡皮巴拉](https://kapibala.asia/sign-up?aff=uBiO) | 注册送 2，已取消签到 | — | ✅ 可用 | — |
+| [卡皮巴拉](https://api.kapibala.io/sign-up?aff=uBiO) | 注册送 2，已取消签到 | — | ✅ 可用 | 2026-12-30 |
 | [长春叙](https://changchunxu.si/sign-up?aff=nS1O) | 注册送 4.5 额度，已取消签到 | Gemini / Claude / DeepSeek / Kimi 等 | ✅ 可用 | — |
 | [EazyData](https://eazydata.org/sign-up?aff=u9aA) | 注册送 100 额度（10 主钱包 + 90 副）；无签到，但有每日抽奖 | — | ✅ 可用 | — |
 | [芋头饭](https://api2.yutou.fun/sign-up?aff=1cSH) | 注册送 150 站内额度（1 比 100），无签到 | 限时开放注册：11 月 30 日 17:00 ～ 12 月 2 日 23:59（已结束）；参考：gemini-4h / 3.8flash 一次 4，小克 35 一次 | 🔒 暂停注册 · 限时开注已结束 | — |

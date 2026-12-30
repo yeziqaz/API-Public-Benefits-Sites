@@ -66,9 +66,10 @@ const SITES_NOCHECKIN = [
     name: '卡皮巴拉',
     category: 'nocheckin',
     condition: '',
-    link: 'https://kapibala.asia/sign-up?aff=uBiO',
+    link: 'https://api.kapibala.io/sign-up?aff=uBiO',
     quota: '注册送 2，已取消签到',
     status: 'ok',
+    checked: '2026-12-30',
   },
 
   {

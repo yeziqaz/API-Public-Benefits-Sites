@@ -19,6 +19,15 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261230_01',
+    date: '2026-12-30',
+    title: '卡皮巴拉换网址',
+    content: '<strong>📝 卡皮巴拉换网址</strong><br>' +
+      '站点从 <code>kapibala.asia</code> 换成 <code>api.kapibala.io</code>，注册链接跟着换成：<br>' +
+      '<a href="https://api.kapibala.io/sign-up?aff=uBiO" target="_blank" rel="noopener">https://api.kapibala.io/sign-up?aff=uBiO</a>',
+    type: 'update',
+  },
+  {
     id: '20261229_01',
     date: '2026-12-29',
     title: '新增无签到站 1route、Coding 站 runcomputer；移除站子：晚晚舟',
