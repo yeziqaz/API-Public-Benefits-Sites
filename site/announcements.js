@@ -19,6 +19,16 @@
 
 const ANNOUNCEMENTS = [
   {
+    id: '20261231_01',
+    date: '2026-12-31',
+    title: '新增签到站：猫猫',
+    content: '<strong>✅ 新增签到站：猫猫</strong><br>' +
+      '试吃 <strong>1</strong>；有签到，<strong>签到集齐一组卡给积分</strong>。<br>' +
+      '参考价格：4c4a <strong>6 积分（0.06）/次</strong>、3.1p <strong>4.2 积分（0.042）/次</strong>、3.8 <strong>1.5 积分（0.015）/次</strong>。<br>' +
+      '<a href="https://maomaochat.com/?aff=6Qw6" target="_blank" rel="noopener">https://maomaochat.com/?aff=6Qw6</a>',
+    type: 'newsite',
+  },
+  {
     id: '20261230_01',
     date: '2026-12-30',
     title: '新增签到站咱喵、纯公益站 api福利站；卡皮巴拉换网址',

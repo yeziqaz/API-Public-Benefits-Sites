@@ -6,6 +6,15 @@
 
 const SITES_CHECKIN = [
   {
+    name: '猫猫',
+    category: 'checkin',
+    condition: '',
+    link: 'https://maomaochat.com/?aff=6Qw6',
+    quota: '试吃 1；有签到，签到集齐一组卡给积分\n参考价格：4c4a 6 积分（0.06）/次、3.1p 4.2 积分（0.042）/次、3.8 1.5 积分（0.015）/次',
+    status: 'ok',
+    checked: '2026-12-31',
+  },
+  {
     name: '咱喵',
     category: 'checkin',
     condition: '',
