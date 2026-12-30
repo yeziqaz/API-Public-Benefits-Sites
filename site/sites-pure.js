@@ -49,4 +49,14 @@ const SITES_PURE = [
     status: 'closed',
     statusText: '未开注册',
   },
+  {
+    name: 'api福利站',
+    category: 'pure',
+    condition: '',
+    link: 'https://apixu.online/register?aff=XK4DCDXB5P2U',
+    models: '只有 GPT6.2sol',
+    note: '公益站',
+    status: 'ok',
+    checked: '2026-12-30',
+  },
 ];

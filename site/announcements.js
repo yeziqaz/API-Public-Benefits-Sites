@@ -21,11 +21,17 @@ const ANNOUNCEMENTS = [
   {
     id: '20261230_01',
     date: '2026-12-30',
-    title: '卡皮巴拉换网址',
-    content: '<strong>📝 卡皮巴拉换网址</strong><br>' +
+    title: '新增签到站咱喵、纯公益站 api福利站；卡皮巴拉换网址',
+    content: '<strong>✅ 新增签到站：咱喵</strong><br>' +
+      '试吃 <strong>1.5</strong>，加群再 +<strong>0.2</strong>；有签到，<strong>连签 7 天 +0.43</strong>。<br>' +
+      '<a href="https://ai.zmeowo.com/sign-up?aff=wQbO" target="_blank" rel="noopener">https://ai.zmeowo.com/sign-up?aff=wQbO</a><br><br>' +
+      '<strong>✅ 新增纯公益站：api福利站</strong><br>' +
+      '公益站，<strong>只有 GPT6.2sol</strong>。<br>' +
+      '<a href="https://apixu.online/register?aff=XK4DCDXB5P2U" target="_blank" rel="noopener">https://apixu.online/register?aff=XK4DCDXB5P2U</a><br><br>' +
+      '<strong>📝 卡皮巴拉换网址</strong><br>' +
       '站点从 <code>kapibala.asia</code> 换成 <code>api.kapibala.io</code>，注册链接跟着换成：<br>' +
       '<a href="https://api.kapibala.io/sign-up?aff=uBiO" target="_blank" rel="noopener">https://api.kapibala.io/sign-up?aff=uBiO</a>',
-    type: 'update',
+    type: 'newsite',
   },
   {
     id: '20261229_01',

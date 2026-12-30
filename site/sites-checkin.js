@@ -6,6 +6,15 @@
 
 const SITES_CHECKIN = [
   {
+    name: '咱喵',
+    category: 'checkin',
+    condition: '',
+    link: 'https://ai.zmeowo.com/sign-up?aff=wQbO',
+    quota: '试吃 1.5，加群再 +0.2\n有签到，连签 7 天 +0.43',
+    status: 'ok',
+    checked: '2026-12-30',
+  },
+  {
     name: '缘起',
     category: 'checkin',
     condition: '已改为有条件签到',
