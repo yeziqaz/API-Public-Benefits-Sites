@@ -351,7 +351,7 @@ const ANNOUNCEMENTS = [
       '<a href="https://hb.dockerspeeds.asia/sign-up?aff=rjz6" target="_blank" rel="noopener">https://hb.dockerspeeds.asia/sign-up?aff=rjz6</a><br><br>' +
       '<strong>📝 卡皮巴拉（取消签到，挪到无签到站）</strong><br>' +
       '现在没有签到了，注册送 2。<br>' +
-      '<a href="https://kapibala.asia/sign-up?aff=uBiO" target="_blank" rel="noopener">https://kapibala.asia/sign-up?aff=uBiO</a><br><br>' +
+      '<a href="https://api.kapibala.io/sign-up?aff=uBiO" target="_blank" rel="noopener">https://api.kapibala.io/sign-up?aff=uBiO</a><br><br>' +
       '<strong>✅ 新增签到站：萨摩耶</strong><br>' +
       '走邀请进群绑定领试吃 1（群号 <code>727231938</code>）；签到额度是递增的，今天 0.02、明天 0.04 这样。活动期间价格：4a 0.06，3.8 0.008，4n 0.06，4h 0.04。<br>' +
       '<a href="https://samoyeye.com/sign-up?aff=YNqN" target="_blank" rel="noopener">https://samoyeye.com/sign-up?aff=YNqN</a><br><br>' +
@@ -405,7 +405,7 @@ const ANNOUNCEMENTS = [
       '<a href="https://modelmq.top/sign-up?aff=SCcg" target="_blank" rel="noopener">https://modelmq.top/sign-up?aff=SCcg</a><br><br>' +
       '<strong>✅ 新增签到站：卡皮巴拉（有条件签到）</strong><br>' +
       '注册送 2，充任意金额开启签到。（现已取消签到，挪到无签到站）<br>' +
-      '<a href="https://kapibala.asia/sign-up?aff=uBiO" target="_blank" rel="noopener">https://kapibala.asia/sign-up?aff=uBiO</a><br><br>' +
+      '<a href="https://api.kapibala.io/sign-up?aff=uBiO" target="_blank" rel="noopener">https://api.kapibala.io/sign-up?aff=uBiO</a><br><br>' +
       '<strong>✅ 新增签到站：神秘的酒馆</strong><br>' +
       '注册 1，签到 0～1，给的还挺多（参考：k克 0.25，哈基米 0.0125）。（现已改为充值任意金额才开签到）<br>' +
       '<a href="https://hb.dockerspeeds.asia/sign-up?aff=rjz6" target="_blank" rel="noopener">https://hb.dockerspeeds.asia/sign-up?aff=rjz6</a><br><br>' +
